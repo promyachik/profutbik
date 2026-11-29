@@ -17,8 +17,8 @@
     "published": "Sun, 15 Nov 2026 20:47:44 GMT",
     "published_iso": "2026-11-15T20:47:44+00:00"
   },
-  "discovered_at": "2026-11-28T21:40:05.806359+00:00",
-  "enriched_at": "2026-11-28T21:40:32.425263+00:00",
+  "discovered_at": "2026-11-29T02:58:45.861415+00:00",
+  "enriched_at": "2026-11-29T02:59:22.919227+00:00",
   "tm_to_club_id": "985",
   "found_in": "local_index",
   "tm_from_club_id": "931",
@@ -84,5 +84,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "calvin-bassey-manchester-united",
-  "rumor_published_at": "2026-11-28T21:41:37.211344+00:00"
+  "rumor_published_at": "2026-11-29T03:01:09.020726+00:00"
 }
