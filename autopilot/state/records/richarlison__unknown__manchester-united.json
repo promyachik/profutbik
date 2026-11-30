@@ -1,0 +1,91 @@
+{
+  "schema_version": 2,
+  "kind": "rumour",
+  "entity_id": "richarlison__unknown__manchester-united",
+  "player": "Richarlison",
+  "from_club": "Tottenham Hotspur",
+  "to_club": "Manchester United",
+  "fee_raw": "",
+  "verdict": "NEW_CANDIDATE",
+  "verdict_reason": "",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "source": {
+    "publisher": "BBC Sport",
+    "tier": "major_media",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ck5y1vne89pro?at_medium=RSS&at_campaign=rss",
+    "title": "Manchester United target Richarlison in January",
+    "published": "Sun, 29 Nov 2026 21:16:24 GMT",
+    "published_iso": "2026-11-29T21:16:24+00:00"
+  },
+  "discovered_at": "2026-11-30T02:10:20.885567+00:00",
+  "enriched_at": "2026-11-30T02:12:08.269613+00:00",
+  "tm_to_club_id": "985",
+  "found_in": "local_index",
+  "tm_from_club_id": "148",
+  "tm_player_id": "378710",
+  "player_full_name": "Richarlison",
+  "birth_date": "1997-05-10",
+  "age": 29,
+  "position": "Centre-Forward",
+  "position_short": "CF",
+  "preferred_foot": "right",
+  "height": 1.84,
+  "contract_until": "2027-06-30",
+  "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/378710-1665608231.jpg",
+  "market_value_points": [
+    {
+      "date": "2020-03-06",
+      "value_eur_m": 65.0
+    },
+    {
+      "date": "2026-06-03",
+      "value_eur_m": 25.0
+    },
+    {
+      "date": "2026-10-07",
+      "value_eur_m": 15.0
+    }
+  ],
+  "nationality_ids": {
+    "nationalityId": 26,
+    "secondNationalityId": 0
+  },
+  "birth_place": "Nova Venécia",
+  "former_clubs_note": "Real Noroeste (2013-2014), América Futebol Clube (2014-2015)",
+  "shirt_number": 9,
+  "is_captain": false,
+  "transfer_date": "2022-07-01",
+  "national_team_debut": "",
+  "squad_analysis": {
+    "same_position_count": 3,
+    "same_position_names": [
+      "Matheus Cunha",
+      "Benjamin Šeško",
+      "Joshua Zirkzee"
+    ],
+    "value_rank": null,
+    "squad_total": 29,
+    "younger_than": 5
+  },
+  "to_club_official_name": "Manchester United",
+  "to_club_context": {
+    "squad_size": 29,
+    "average_age": "26.4",
+    "squad_value": {
+      "prefix": "€",
+      "content": "928.80",
+      "suffix": "M"
+    },
+    "average_player_value": {
+      "prefix": "€",
+      "content": "32.03",
+      "suffix": "M"
+    },
+    "stadium": "Sir Matt Busby Way",
+    "city": "Manchester"
+  },
+  "block_reason": "",
+  "block_detail": "",
+  "rumor_slug": "richarlison-manchester-united",
+  "rumor_published_at": "2026-11-30T02:12:29.613697+00:00"
+}

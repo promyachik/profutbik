@@ -3206,6 +3206,26 @@
   ],
   "rumors": [
     {
+      "slug": "richarlison-manchester-united",
+      "url": "rumors/richarlison-manchester-united/",
+      "title": "Richarlison и Manchester United: слух",
+      "player": "Richarlison",
+      "tm_id": "378710",
+      "status": "rumour",
+      "status_display": "слух",
+      "status_css": "is-rumor",
+      "group": "rumor",
+      "date": "2026-11-30T02:12:29+00:00",
+      "sort_ts": 1796004749.0,
+      "from_name": "Tottenham Hotspur",
+      "to_name": "Manchester United",
+      "from_logo": "images/clubs/api/rendered/47-96683ae591e9.png",
+      "to_logo": "images/clubs/api/rendered/33-6dff7e1a3d7d.png",
+      "fee": "Сумма не называется",
+      "from_club_id": "47",
+      "to_club_id": "33"
+    },
+    {
       "slug": "nathan-collins-manchester-united",
       "url": "rumors/nathan-collins-manchester-united/",
       "title": "Nathan Collins и Manchester United: слух",
