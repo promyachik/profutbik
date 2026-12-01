@@ -17,8 +17,8 @@
     "published": "Sat, 21 Nov 2026 20:35:12 GMT",
     "published_iso": "2026-11-21T20:35:12+00:00"
   },
-  "discovered_at": "2026-12-01T03:02:43.790102+00:00",
-  "enriched_at": "2026-12-01T03:03:17.159325+00:00",
+  "discovered_at": "2026-12-01T20:50:28.615451+00:00",
+  "enriched_at": "2026-12-01T20:50:58.120422+00:00",
   "tm_to_club_id": "5",
   "found_in": "local_index",
   "tm_from_club_id": "985",
@@ -85,5 +85,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "bruno-fernandes-ac-milan",
-  "rumor_published_at": "2026-12-01T03:04:44.032529+00:00"
+  "rumor_published_at": "2026-12-01T20:52:14.076172+00:00"
 }
