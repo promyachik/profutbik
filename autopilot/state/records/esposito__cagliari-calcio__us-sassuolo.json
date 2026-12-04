@@ -18,7 +18,7 @@
     "published_iso": "2026-08-29T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.575663+00:00",
-  "enriched_at": "2026-12-03T18:46:00.198304+00:00",
+  "enriched_at": "2026-12-04T09:55:10.967334+00:00",
   "tm_to_club_id": "6574",
   "tm_player_id": "538918",
   "birth_date": "2002-07-02",
@@ -62,7 +62,7 @@
   "to_club_official_name": "US Sassuolo",
   "to_club_context": {
     "squad_size": 32,
-    "average_age": "25.7",
+    "average_age": "25.8",
     "squad_value": {
       "prefix": "€",
       "content": "219.10",
