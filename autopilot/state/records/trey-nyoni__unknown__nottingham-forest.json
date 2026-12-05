@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T05:43:23+00:00"
   },
   "discovered_at": "2026-09-24T19:57:18.288224+00:00",
-  "enriched_at": "2026-12-05T01:44:43.237449+00:00",
+  "enriched_at": "2026-12-05T10:33:14.336524+00:00",
   "tm_to_club_id": "703",
   "tm_from_club_id": "31",
   "tm_player_id": "1045123",
@@ -29,7 +29,7 @@
   "position_short": "CM",
   "preferred_foot": "right",
   "height": 1.8,
-  "contract_until": "",
+  "contract_until": "2032-06-30",
   "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/1045123-1708933240.jpg",
   "market_value_points": [
     {
