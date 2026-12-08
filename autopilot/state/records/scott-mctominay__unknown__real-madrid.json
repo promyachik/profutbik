@@ -18,13 +18,13 @@
     "published_iso": "2026-10-08T21:10:23+00:00"
   },
   "discovered_at": "2026-11-01T22:45:16.498589+00:00",
-  "enriched_at": "2026-12-07T21:45:52.697484+00:00",
+  "enriched_at": "2026-12-08T07:35:40.348602+00:00",
   "tm_to_club_id": "418",
   "tm_from_club_id": "6195",
   "tm_player_id": "315969",
   "player_full_name": "Scott McTominay",
   "birth_date": "1996-12-08",
-  "age": 29,
+  "age": 30,
   "position": "Central Midfield",
   "position_short": "CM",
   "preferred_foot": "right",
@@ -64,7 +64,7 @@
     ],
     "value_rank": null,
     "squad_total": 26,
-    "younger_than": 5
+    "younger_than": 4
   },
   "to_club_official_name": "Real Madrid",
   "to_club_context": {
