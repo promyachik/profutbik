@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.572464+00:00",
-  "enriched_at": "2026-12-08T07:34:53.052352+00:00",
+  "enriched_at": "2026-12-08T19:44:19.110581+00:00",
   "tm_to_club_id": "667",
   "tm_player_id": "670717",
   "birth_date": "2005-03-14",
@@ -31,16 +31,12 @@
   "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/670717-1742314930.jpg",
   "market_value_points": [
     {
-      "date": "2025-12-09",
-      "value_eur_m": 20.0
-    },
-    {
-      "date": "2026-03-09",
-      "value_eur_m": 17.0
-    },
-    {
       "date": "2026-06-03",
       "value_eur_m": 15.0
+    },
+    {
+      "date": "2026-12-08",
+      "value_eur_m": 20.0
     }
   ],
   "nationality_ids": {
@@ -59,7 +55,7 @@
       "Diogo Sousa",
       "Maxi Oyedele"
     ],
-    "value_rank": 10,
+    "value_rank": 5,
     "squad_total": 30,
     "younger_than": 12
   },
@@ -69,12 +65,12 @@
     "average_age": "21.6",
     "squad_value": {
       "prefix": "€",
-      "content": "320.90",
+      "content": "308.50",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "10.70",
+      "content": "10.28",
       "suffix": "M"
     },
     "stadium": "12 rue de l’Extenwoerth",
