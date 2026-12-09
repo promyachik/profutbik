@@ -18,7 +18,7 @@
     "published_iso": "2026-08-18T21:02:44+00:00"
   },
   "discovered_at": "2026-09-11T21:54:24.569747+00:00",
-  "enriched_at": "2026-12-08T19:44:30.734347+00:00",
+  "enriched_at": "2026-12-09T04:43:01.528605+00:00",
   "tm_to_club_id": "1114",
   "tm_from_club_id": "27",
   "tm_player_id": "132098",
@@ -62,13 +62,13 @@
       "Kader Meïté"
     ],
     "value_rank": null,
-    "squad_total": 29,
+    "squad_total": 28,
     "younger_than": 4
   },
   "to_club_official_name": "Al-Hilal SFC",
   "to_club_context": {
-    "squad_size": 29,
-    "average_age": "27.4",
+    "squad_size": 28,
+    "average_age": "27.6",
     "squad_value": {
       "prefix": "€",
       "content": "240.02",
@@ -76,7 +76,7 @@
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "8.28",
+      "content": "8.57",
       "suffix": "M"
     },
     "stadium": "",
@@ -84,6 +84,6 @@
   },
   "block_reason": "слух не публикуется",
   "block_detail": "не определены API-Football id клубов",
-  "rumor_attempts": 392,
+  "rumor_attempts": 393,
   "found_in": "local_index"
 }

@@ -3206,6 +3206,26 @@
   ],
   "rumors": [
     {
+      "slug": "destiny-udogie-manchester-united",
+      "url": "rumors/destiny-udogie-manchester-united/",
+      "title": "Destiny Udogie и Manchester United: слух",
+      "player": "Destiny Udogie",
+      "tm_id": "556385",
+      "status": "rumour",
+      "status_display": "слух",
+      "status_css": "is-rumor",
+      "group": "rumor",
+      "date": "2026-12-09T04:43:53+00:00",
+      "sort_ts": 1796791433.0,
+      "from_name": "Tottenham Hotspur",
+      "to_name": "Manchester United",
+      "from_logo": "images/clubs/api/rendered/47-96683ae591e9.png",
+      "to_logo": "images/clubs/api/rendered/33-6dff7e1a3d7d.png",
+      "fee": "Сумма не называется",
+      "from_club_id": "47",
+      "to_club_id": "33"
+    },
+    {
       "slug": "richarlison-manchester-united",
       "url": "rumors/richarlison-manchester-united/",
       "title": "Richarlison и Manchester United: слух",
