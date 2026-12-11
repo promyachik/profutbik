@@ -17,8 +17,8 @@
     "published": "Sun, 29 Nov 2026 21:16:24 GMT",
     "published_iso": "2026-11-29T21:16:24+00:00"
   },
-  "discovered_at": "2026-12-10T08:11:52.894768+00:00",
-  "enriched_at": "2026-12-10T08:13:10.560611+00:00",
+  "discovered_at": "2026-12-11T01:56:18.559769+00:00",
+  "enriched_at": "2026-12-11T01:58:25.808834+00:00",
   "tm_to_club_id": "985",
   "found_in": "local_index",
   "tm_from_club_id": "148",
@@ -87,5 +87,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "richarlison-manchester-united",
-  "rumor_published_at": "2026-12-10T08:13:25.965191+00:00"
+  "rumor_published_at": "2026-12-11T01:58:49.719495+00:00"
 }
