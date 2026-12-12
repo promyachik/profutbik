@@ -17,8 +17,8 @@
     "published": "Tue, 08 Dec 2026 21:06:21 GMT",
     "published_iso": "2026-12-08T21:06:21+00:00"
   },
-  "discovered_at": "2026-12-11T17:58:46.441255+00:00",
-  "enriched_at": "2026-12-11T18:01:06.287538+00:00",
+  "discovered_at": "2026-12-12T09:23:31.385256+00:00",
+  "enriched_at": "2026-12-12T09:25:02.537998+00:00",
   "tm_to_club_id": "985",
   "found_in": "local_index",
   "tm_from_club_id": "148",
@@ -86,5 +86,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "destiny-udogie-manchester-united",
-  "rumor_published_at": "2026-12-11T18:01:21.784862+00:00"
+  "rumor_published_at": "2026-12-12T09:25:11.707401+00:00"
 }

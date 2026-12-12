@@ -3206,6 +3206,26 @@
   ],
   "rumors": [
     {
+      "slug": "michael-kayode-manchester-city",
+      "url": "rumors/michael-kayode-manchester-city/",
+      "title": "Michael Kayode и Manchester City: слух",
+      "player": "Michael Kayode",
+      "tm_id": "823486",
+      "status": "rumour",
+      "status_display": "слух",
+      "status_css": "is-rumor",
+      "group": "rumor",
+      "date": "2026-12-12T09:25:11+00:00",
+      "sort_ts": 1797067511.0,
+      "from_name": "Brentford FC",
+      "to_name": "Manchester City",
+      "from_logo": "images/clubs/api/rendered/55-1e74d7350dc6.png",
+      "to_logo": "images/clubs/api/rendered/50-448f2e57b69e.png",
+      "fee": "Сумма не называется",
+      "from_club_id": "55",
+      "to_club_id": "50"
+    },
+    {
       "slug": "destiny-udogie-manchester-united",
       "url": "rumors/destiny-udogie-manchester-united/",
       "title": "Destiny Udogie и Manchester United: слух",

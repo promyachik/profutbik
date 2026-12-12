@@ -1,0 +1,86 @@
+{
+  "schema_version": 2,
+  "kind": "rumour",
+  "entity_id": "kayode__unknown__manchester-city",
+  "player": "Kayode",
+  "from_club": "Brentford FC",
+  "to_club": "Manchester City",
+  "fee_raw": "",
+  "verdict": "NEW_CANDIDATE",
+  "verdict_reason": "",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "source": {
+    "publisher": "BBC Sport",
+    "tier": "major_media",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+    "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
+    "published": "Fri, 11 Dec 2026 22:11:22 GMT",
+    "published_iso": "2026-12-11T22:11:22+00:00"
+  },
+  "discovered_at": "2026-12-12T09:23:29.751919+00:00",
+  "enriched_at": "2026-12-12T09:24:39.095893+00:00",
+  "tm_to_club_id": "281",
+  "found_in": "local_index",
+  "tm_from_club_id": "1148",
+  "tm_player_id": "823486",
+  "player_full_name": "Michael Kayode",
+  "birth_date": "2004-07-10",
+  "age": 22,
+  "position": "Right-Back",
+  "position_short": "RB",
+  "preferred_foot": "right",
+  "height": 1.79,
+  "contract_until": "2032-06-30",
+  "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/823486-1725531169.jpg",
+  "market_value_points": [
+    {
+      "date": "2026-03-09",
+      "value_eur_m": 35.0
+    },
+    {
+      "date": "2026-06-03",
+      "value_eur_m": 40.0
+    }
+  ],
+  "nationality_ids": {
+    "nationalityId": 75,
+    "secondNationalityId": 124
+  },
+  "birth_place": "Borgomanero",
+  "former_clubs_note": "Juventus FC (2014-2018), ASDC Gozzano (2018-2020), ACF Fiorentina (2021-2023)",
+  "shirt_number": 33,
+  "is_captain": false,
+  "transfer_date": "2025-07-01",
+  "national_team_debut": "2026-09-28",
+  "squad_analysis": {
+    "same_position_count": 2,
+    "same_position_names": [
+      "Matheus Nunes",
+      "Rico Lewis"
+    ],
+    "value_rank": null,
+    "squad_total": 24,
+    "younger_than": 17
+  },
+  "to_club_official_name": "Manchester City",
+  "to_club_context": {
+    "squad_size": 24,
+    "average_age": "25.7",
+    "squad_value": {
+      "prefix": "€",
+      "content": "1.50",
+      "suffix": "B"
+    },
+    "average_player_value": {
+      "prefix": "€",
+      "content": "62.43",
+      "suffix": "M"
+    },
+    "stadium": "Etihad Stadium, Etihad Campus",
+    "city": "Manchester"
+  },
+  "block_reason": "",
+  "block_detail": "",
+  "rumor_slug": "michael-kayode-manchester-city",
+  "rumor_published_at": "2026-12-12T09:25:11.702819+00:00"
+}
