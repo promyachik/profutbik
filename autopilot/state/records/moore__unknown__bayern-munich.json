@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "kind": "rumour",
+  "entity_id": "moore__unknown__bayern-munich",
+  "player": "Moore",
+  "from_club": "",
+  "to_club": "Bayern Munich",
+  "fee_raw": "",
+  "verdict": "NEW_CANDIDATE",
+  "verdict_reason": "",
+  "pipeline_state": "NEEDS_REVIEW",
+  "source": {
+    "publisher": "BBC Sport",
+    "tier": "major_media",
+    "url": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
+    "title": "Bayern want Spurs winger Moore - Monday's gossip",
+    "published": "Sun, 13 Dec 2026 20:40:15 GMT",
+    "published_iso": "2026-12-13T20:40:15+00:00"
+  },
+  "discovered_at": "2026-12-14T05:34:37.994706+00:00",
+  "enriched_at": "2026-12-14T05:35:49.121545+00:00",
+  "tm_to_club_id": "27",
+  "block_reason": "AMBIGUOUS_PLAYER",
+  "block_detail": "однофамильцы в наших составах: Mikey Moore, Simon Moore"
+}
