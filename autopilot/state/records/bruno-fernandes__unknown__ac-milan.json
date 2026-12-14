@@ -17,8 +17,8 @@
     "published": "Sat, 21 Nov 2026 20:35:12 GMT",
     "published_iso": "2026-11-21T20:35:12+00:00"
   },
-  "discovered_at": "2026-12-14T05:34:39.503450+00:00",
-  "enriched_at": "2026-12-14T05:35:06.658238+00:00",
+  "discovered_at": "2026-12-14T23:15:32.795852+00:00",
+  "enriched_at": "2026-12-14T23:16:08.207070+00:00",
   "tm_to_club_id": "5",
   "found_in": "local_index",
   "tm_from_club_id": "985",
@@ -30,7 +30,7 @@
   "position_short": "AM",
   "preferred_foot": "right",
   "height": 1.83,
-  "contract_until": "2027-06-30",
+  "contract_until": "2028-06-30",
   "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/240306-1683882766.jpg",
   "market_value_points": [
     {
@@ -85,5 +85,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "bruno-fernandes-ac-milan",
-  "rumor_published_at": "2026-12-14T05:36:14.351193+00:00"
+  "rumor_published_at": "2026-12-14T23:17:42.399363+00:00"
 }
