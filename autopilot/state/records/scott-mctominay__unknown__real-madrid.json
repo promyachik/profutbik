@@ -18,7 +18,7 @@
     "published_iso": "2026-10-08T21:10:23+00:00"
   },
   "discovered_at": "2026-11-01T22:45:16.498589+00:00",
-  "enriched_at": "2026-12-14T23:17:24.122222+00:00",
+  "enriched_at": "2026-12-15T17:01:00.269497+00:00",
   "tm_to_club_id": "418",
   "tm_from_club_id": "6195",
   "tm_player_id": "315969",
@@ -72,12 +72,12 @@
     "average_age": "26.4",
     "squad_value": {
       "prefix": "€",
-      "content": "1.50",
+      "content": "1.47",
       "suffix": "B"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "57.50",
+      "content": "56.44",
       "suffix": "M"
     },
     "stadium": "Avenida de Concha Espina 1",

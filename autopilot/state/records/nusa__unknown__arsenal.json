@@ -17,8 +17,8 @@
     "published": "Mon, 23 Nov 2026 21:41:52 GMT",
     "published_iso": "2026-11-23T21:41:52+00:00"
   },
-  "discovered_at": "2026-12-14T23:15:32.794361+00:00",
-  "enriched_at": "2026-12-14T23:17:10.198177+00:00",
+  "discovered_at": "2026-12-15T16:59:30.481869+00:00",
+  "enriched_at": "2026-12-15T17:00:48.836169+00:00",
   "tm_to_club_id": "11",
   "found_in": "local_index",
   "tm_from_club_id": "23826",
@@ -31,7 +31,7 @@
   "preferred_foot": "right",
   "height": 1.83,
   "contract_until": "2029-06-30",
-  "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/894914-1724337096.jpg",
+  "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/894914-1797327017.jpg",
   "market_value_points": [
     {
       "date": "2026-10-02",
@@ -81,5 +81,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "antonio-nusa-arsenal",
-  "rumor_published_at": "2026-12-14T23:17:42.410000+00:00"
+  "rumor_published_at": "2026-12-15T17:01:15.973040+00:00"
 }

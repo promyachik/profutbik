@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T12:45:00+00:00"
   },
   "discovered_at": "2026-09-01T16:50:02.006995+00:00",
-  "enriched_at": "2026-12-14T23:16:54.666281+00:00",
+  "enriched_at": "2026-12-15T17:00:36.603718+00:00",
   "tm_to_club_id": "131",
   "tm_player_id": "363205",
   "player_full_name": "Gabriel Jesus",
@@ -36,12 +36,12 @@
       "value_eur_m": 80.0
     },
     {
-      "date": "2025-12-09",
-      "value_eur_m": 20.0
-    },
-    {
       "date": "2026-06-03",
       "value_eur_m": 17.0
+    },
+    {
+      "date": "2026-12-15",
+      "value_eur_m": 15.0
     }
   ],
   "nationality_ids": {
@@ -70,12 +70,12 @@
     "average_age": "25.5",
     "squad_value": {
       "prefix": "€",
-      "content": "1.30",
+      "content": "1.35",
       "suffix": "B"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "47.99",
+      "content": "49.90",
       "suffix": "M"
     },
     "stadium": "Avinguda Arístides Maillol ",
