@@ -18,7 +18,7 @@
     "published_iso": "2026-08-21T12:00:00+00:00"
   },
   "discovered_at": "2026-09-06T17:26:39.114112+00:00",
-  "enriched_at": "2026-12-16T08:00:22.823083+00:00",
+  "enriched_at": "2026-12-16T18:53:03.313620+00:00",
   "tm_to_club_id": "964",
   "tm_player_id": "691920",
   "birth_date": "2002-06-13",
@@ -31,12 +31,12 @@
   "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/691920-1789109908.png",
   "market_value_points": [
     {
-      "date": "2025-12-16",
-      "value_eur_m": 6.0
-    },
-    {
       "date": "2026-05-26",
       "value_eur_m": 7.0
+    },
+    {
+      "date": "2026-12-16",
+      "value_eur_m": 8.0
     }
   ],
   "nationality_ids": {
@@ -54,7 +54,7 @@
     "same_position_names": [
       "Wilmar Barrios"
     ],
-    "value_rank": 11,
+    "value_rank": 9,
     "squad_total": 25,
     "younger_than": 14
   },
@@ -64,12 +64,12 @@
     "average_age": "26.2",
     "squad_value": {
       "prefix": "€",
-      "content": "177.50",
+      "content": "171.30",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "7.10",
+      "content": "6.85",
       "suffix": "M"
     },
     "stadium": "Prospekt Dobrolyubova, 16, building 2A",
