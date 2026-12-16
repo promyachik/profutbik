@@ -18,9 +18,8 @@
     "published_iso": "2026-11-21T20:35:12+00:00"
   },
   "discovered_at": "2026-12-15T16:59:30.542294+00:00",
-  "enriched_at": "2026-12-15T16:59:59.823048+00:00",
+  "enriched_at": "2026-12-16T07:59:25.674238+00:00",
   "tm_to_club_id": "5",
-  "found_in": "local_index",
   "tm_from_club_id": "985",
   "tm_player_id": "240306",
   "player_full_name": "Bruno Fernandes",
@@ -85,5 +84,6 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "bruno-fernandes-ac-milan",
-  "rumor_published_at": "2026-12-15T17:01:15.963412+00:00"
+  "rumor_published_at": "2026-12-15T17:01:15.963412+00:00",
+  "found_in": "local_index"
 }
