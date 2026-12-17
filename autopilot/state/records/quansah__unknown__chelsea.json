@@ -18,7 +18,7 @@
     "published_iso": "2026-12-15T21:16:00+00:00"
   },
   "discovered_at": "2026-12-16T07:58:41.290565+00:00",
-  "enriched_at": "2026-12-17T07:08:02.559627+00:00",
+  "enriched_at": "2026-12-17T14:15:26.984734+00:00",
   "tm_to_club_id": "631",
   "tm_from_club_id": "15",
   "tm_player_id": "632349",
@@ -56,8 +56,8 @@
     "same_position_names": [
       "Maxence Lacroix",
       "Levi Colwill",
-      "Wesley Fofana",
-      "Josh Acheampong"
+      "Josh Acheampong",
+      "Wesley Fofana"
     ],
     "value_rank": null,
     "squad_total": 28,
@@ -69,12 +69,12 @@
     "average_age": "24.6",
     "squad_value": {
       "prefix": "€",
-      "content": "1.15",
+      "content": "1.14",
       "suffix": "B"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "41.13",
+      "content": "40.75",
       "suffix": "M"
     },
     "stadium": "Fulham Road",

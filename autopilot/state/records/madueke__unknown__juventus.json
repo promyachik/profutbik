@@ -18,7 +18,7 @@
     "published_iso": "2026-10-05T20:38:51+00:00"
   },
   "discovered_at": "2026-10-29T18:24:09.753208+00:00",
-  "enriched_at": "2026-12-17T07:07:45.376176+00:00",
+  "enriched_at": "2026-12-17T14:15:07.124845+00:00",
   "tm_to_club_id": "506",
   "tm_from_club_id": "11",
   "tm_player_id": "503987",
@@ -33,12 +33,12 @@
   "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/503987-1788426614.jpg",
   "market_value_points": [
     {
-      "date": "2026-06-03",
-      "value_eur_m": 50.0
-    },
-    {
       "date": "2026-10-07",
       "value_eur_m": 45.0
+    },
+    {
+      "date": "2026-12-17",
+      "value_eur_m": 50.0
     }
   ],
   "nationality_ids": {

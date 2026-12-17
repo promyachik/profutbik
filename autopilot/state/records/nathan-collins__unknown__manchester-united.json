@@ -17,8 +17,8 @@
     "published": "Tue, 24 Nov 2026 20:51:44 GMT",
     "published_iso": "2026-11-24T20:51:44+00:00"
   },
-  "discovered_at": "2026-12-17T07:06:23.035099+00:00",
-  "enriched_at": "2026-12-17T07:07:52.403047+00:00",
+  "discovered_at": "2026-12-17T14:13:18.450736+00:00",
+  "enriched_at": "2026-12-17T14:15:15.364324+00:00",
   "tm_to_club_id": "985",
   "found_in": "local_index",
   "tm_from_club_id": "1148",
@@ -38,11 +38,11 @@
       "value_eur_m": 35.0
     },
     {
-      "date": "2026-03-09",
+      "date": "2026-06-03",
       "value_eur_m": 30.0
     },
     {
-      "date": "2026-06-03",
+      "date": "2026-12-17",
       "value_eur_m": 30.0
     }
   ],
@@ -59,8 +59,8 @@
   "squad_analysis": {
     "same_position_count": 5,
     "same_position_names": [
-      "Lisandro Martínez",
       "Leny Yoro",
+      "Lisandro Martínez",
       "Ayden Heaven",
       "Matthijs de Ligt"
     ],
@@ -74,12 +74,12 @@
     "average_age": "26.5",
     "squad_value": {
       "prefix": "€",
-      "content": "928.80",
+      "content": "804.78",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "32.03",
+      "content": "27.75",
       "suffix": "M"
     },
     "stadium": "Sir Matt Busby Way",
@@ -88,5 +88,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "nathan-collins-manchester-united",
-  "rumor_published_at": "2026-12-17T07:08:24.338062+00:00"
+  "rumor_published_at": "2026-12-17T14:15:50.839211+00:00"
 }

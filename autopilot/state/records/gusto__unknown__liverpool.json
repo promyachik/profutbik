@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T22:40:28+00:00"
   },
   "discovered_at": "2026-09-25T18:03:49.290226+00:00",
-  "enriched_at": "2026-12-17T07:07:36.604145+00:00",
+  "enriched_at": "2026-12-17T14:14:56.690640+00:00",
   "tm_to_club_id": "31",
   "tm_from_club_id": "631",
   "tm_player_id": "620322",
@@ -33,12 +33,12 @@
   "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/620322-1752061866.jpg",
   "market_value_points": [
     {
-      "date": "2025-12-09",
+      "date": "2026-06-03",
       "value_eur_m": 35.0
     },
     {
-      "date": "2026-06-03",
-      "value_eur_m": 35.0
+      "date": "2026-12-17",
+      "value_eur_m": 32.0
     }
   ],
   "nationality_ids": {
@@ -67,12 +67,12 @@
     "average_age": "25.6",
     "squad_value": {
       "prefix": "€",
-      "content": "1.09",
+      "content": "1.15",
       "suffix": "B"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "35.14",
+      "content": "37.25",
       "suffix": "M"
     },
     "stadium": "Anfield Road",

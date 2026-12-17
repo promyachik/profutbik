@@ -18,7 +18,7 @@
     "published_iso": "2026-10-07T20:56:06+00:00"
   },
   "discovered_at": "2026-10-31T21:25:20.479407+00:00",
-  "enriched_at": "2026-12-17T07:06:26.611038+00:00",
+  "enriched_at": "2026-12-17T14:13:23.915604+00:00",
   "tm_to_club_id": "985",
   "tm_from_club_id": "989",
   "tm_player_id": "654539",
@@ -33,12 +33,12 @@
   "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/654539-1754901329.jpg",
   "market_value_points": [
     {
-      "date": "2026-06-03",
-      "value_eur_m": 30.0
-    },
-    {
       "date": "2026-10-07",
       "value_eur_m": 35.0
+    },
+    {
+      "date": "2026-12-17",
+      "value_eur_m": 40.0
     }
   ],
   "nationality_ids": {
@@ -67,12 +67,12 @@
     "average_age": "26.5",
     "squad_value": {
       "prefix": "€",
-      "content": "928.80",
+      "content": "804.78",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "32.03",
+      "content": "27.75",
       "suffix": "M"
     },
     "stadium": "Sir Matt Busby Way",

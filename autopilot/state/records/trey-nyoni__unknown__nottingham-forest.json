@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T05:43:23+00:00"
   },
   "discovered_at": "2026-09-24T19:57:18.288224+00:00",
-  "enriched_at": "2026-12-17T07:08:10.691491+00:00",
+  "enriched_at": "2026-12-17T14:15:36.490352+00:00",
   "tm_to_club_id": "703",
   "tm_from_club_id": "31",
   "tm_player_id": "1045123",
@@ -33,12 +33,12 @@
   "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/1045123-1708933240.jpg",
   "market_value_points": [
     {
-      "date": "2026-06-03",
-      "value_eur_m": 8.0
-    },
-    {
       "date": "2026-10-07",
       "value_eur_m": 18.0
+    },
+    {
+      "date": "2026-12-17",
+      "value_eur_m": 35.0
     }
   ],
   "nationality_ids": {
@@ -69,12 +69,12 @@
     "average_age": "27.3",
     "squad_value": {
       "prefix": "€",
-      "content": "554.00",
+      "content": "559.80",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "23.08",
+      "content": "23.32",
       "suffix": "M"
     },
     "stadium": "The City Ground",

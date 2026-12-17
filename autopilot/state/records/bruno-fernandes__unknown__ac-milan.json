@@ -18,7 +18,7 @@
     "published_iso": "2026-11-21T20:35:12+00:00"
   },
   "discovered_at": "2026-12-15T16:59:30.542294+00:00",
-  "enriched_at": "2026-12-17T07:06:57.172416+00:00",
+  "enriched_at": "2026-12-17T14:14:06.469246+00:00",
   "tm_to_club_id": "5",
   "tm_from_club_id": "985",
   "tm_player_id": "240306",
@@ -37,12 +37,12 @@
       "value_eur_m": 90.0
     },
     {
-      "date": "2025-12-09",
-      "value_eur_m": 40.0
-    },
-    {
       "date": "2026-06-03",
       "value_eur_m": 35.0
+    },
+    {
+      "date": "2026-12-17",
+      "value_eur_m": 30.0
     }
   ],
   "nationality_ids": {

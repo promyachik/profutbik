@@ -17,8 +17,8 @@
     "published": "Sun, 29 Nov 2026 21:16:24 GMT",
     "published_iso": "2026-11-29T21:16:24+00:00"
   },
-  "discovered_at": "2026-12-17T07:06:23.033491+00:00",
-  "enriched_at": "2026-12-17T07:08:02.833054+00:00",
+  "discovered_at": "2026-12-17T14:13:18.448144+00:00",
+  "enriched_at": "2026-12-17T14:15:27.693435+00:00",
   "tm_to_club_id": "985",
   "found_in": "local_index",
   "tm_from_club_id": "148",
@@ -38,12 +38,12 @@
       "value_eur_m": 65.0
     },
     {
-      "date": "2026-06-03",
-      "value_eur_m": 25.0
-    },
-    {
       "date": "2026-10-07",
       "value_eur_m": 15.0
+    },
+    {
+      "date": "2026-12-17",
+      "value_eur_m": 10.0
     }
   ],
   "nationality_ids": {
@@ -72,12 +72,12 @@
     "average_age": "26.5",
     "squad_value": {
       "prefix": "€",
-      "content": "928.80",
+      "content": "804.78",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "32.03",
+      "content": "27.75",
       "suffix": "M"
     },
     "stadium": "Sir Matt Busby Way",
@@ -86,5 +86,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "richarlison-manchester-united",
-  "rumor_published_at": "2026-12-17T07:08:24.339257+00:00"
+  "rumor_published_at": "2026-12-17T14:15:50.841626+00:00"
 }

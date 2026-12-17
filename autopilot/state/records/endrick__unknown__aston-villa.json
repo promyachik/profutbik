@@ -18,7 +18,7 @@
     "published_iso": "2026-10-06T20:20:01+00:00"
   },
   "discovered_at": "2026-10-30T20:41:26.000981+00:00",
-  "enriched_at": "2026-12-17T07:07:19.930154+00:00",
+  "enriched_at": "2026-12-17T14:14:36.154238+00:00",
   "tm_to_club_id": "405",
   "tm_from_club_id": "418",
   "tm_player_id": "971570",
@@ -72,12 +72,12 @@
     "average_age": "26.3",
     "squad_value": {
       "prefix": "€",
-      "content": "633.70",
+      "content": "664.20",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "22.63",
+      "content": "23.72",
       "suffix": "M"
     },
     "stadium": "Villa Park",

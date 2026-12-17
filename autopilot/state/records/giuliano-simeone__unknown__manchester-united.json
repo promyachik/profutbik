@@ -18,7 +18,7 @@
     "published_iso": "2026-10-12T20:49:48+00:00"
   },
   "discovered_at": "2026-11-05T15:45:39.944798+00:00",
-  "enriched_at": "2026-12-17T07:07:36.177081+00:00",
+  "enriched_at": "2026-12-17T14:14:56.498743+00:00",
   "tm_to_club_id": "985",
   "tm_from_club_id": "13",
   "tm_player_id": "742201",
@@ -68,12 +68,12 @@
     "average_age": "26.5",
     "squad_value": {
       "prefix": "€",
-      "content": "928.80",
+      "content": "804.78",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "32.03",
+      "content": "27.75",
       "suffix": "M"
     },
     "stadium": "Sir Matt Busby Way",

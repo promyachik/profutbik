@@ -17,8 +17,8 @@
     "published": "Sat, 28 Nov 2026 21:26:08 GMT",
     "published_iso": "2026-11-28T21:26:08+00:00"
   },
-  "discovered_at": "2026-12-17T07:06:23.034015+00:00",
-  "enriched_at": "2026-12-17T07:07:23.669820+00:00",
+  "discovered_at": "2026-12-17T14:13:18.448945+00:00",
+  "enriched_at": "2026-12-17T14:14:40.832095+00:00",
   "tm_to_club_id": "631",
   "tm_player_id": "1056993",
   "player_full_name": "Estêvão",
@@ -32,12 +32,12 @@
   "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/1056993-1766148652.jpg",
   "market_value_points": [
     {
-      "date": "2025-12-09",
+      "date": "2026-06-03",
       "value_eur_m": 80.0
     },
     {
-      "date": "2026-06-03",
-      "value_eur_m": 80.0
+      "date": "2026-12-17",
+      "value_eur_m": 75.0
     }
   ],
   "nationality_ids": {
@@ -66,12 +66,12 @@
     "average_age": "24.6",
     "squad_value": {
       "prefix": "€",
-      "content": "1.15",
+      "content": "1.14",
       "suffix": "B"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "41.13",
+      "content": "40.75",
       "suffix": "M"
     },
     "stadium": "Fulham Road",
