@@ -3206,6 +3206,26 @@
   ],
   "rumors": [
     {
+      "slug": "nico-schlotterbeck-manchester-united",
+      "url": "rumors/nico-schlotterbeck-manchester-united/",
+      "title": "Nico Schlotterbeck и Manchester United: слух",
+      "player": "Nico Schlotterbeck",
+      "tm_id": "388198",
+      "status": "rumour",
+      "status_display": "слух",
+      "status_css": "is-rumor",
+      "group": "rumor",
+      "date": "2026-12-17T00:54:27+00:00",
+      "sort_ts": 1797468867.0,
+      "from_name": "Borussia Dortmund",
+      "to_name": "Manchester United",
+      "from_logo": "images/clubs/api/rendered/165-17e1ca84f0e3.png",
+      "to_logo": "images/clubs/api/rendered/33-6dff7e1a3d7d.png",
+      "fee": "Сумма не называется",
+      "from_club_id": "165",
+      "to_club_id": "33"
+    },
+    {
       "slug": "joe-willock-liverpool",
       "url": "rumors/joe-willock-liverpool/",
       "title": "Joe Willock и Liverpool: слух",
