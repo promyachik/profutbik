@@ -17,8 +17,8 @@
     "published": "Mon, 23 Nov 2026 21:41:52 GMT",
     "published_iso": "2026-11-23T21:41:52+00:00"
   },
-  "discovered_at": "2026-12-17T00:52:27.723075+00:00",
-  "enriched_at": "2026-12-17T00:53:56.756752+00:00",
+  "discovered_at": "2026-12-17T07:06:23.035503+00:00",
+  "enriched_at": "2026-12-17T07:07:53.053591+00:00",
   "tm_to_club_id": "11",
   "found_in": "local_index",
   "tm_from_club_id": "23826",
@@ -81,5 +81,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "antonio-nusa-arsenal",
-  "rumor_published_at": "2026-12-17T00:54:27.090815+00:00"
+  "rumor_published_at": "2026-12-17T07:08:24.338325+00:00"
 }
