@@ -18,13 +18,13 @@
     "published_iso": "2026-10-12T20:49:48+00:00"
   },
   "discovered_at": "2026-11-05T15:45:39.944798+00:00",
-  "enriched_at": "2026-12-17T19:16:21.657283+00:00",
+  "enriched_at": "2026-12-17T23:01:41.243381+00:00",
   "tm_to_club_id": "985",
   "tm_from_club_id": "13",
   "tm_player_id": "742201",
   "player_full_name": "Giuliano Simeone",
   "birth_date": "2002-12-18",
-  "age": 23,
+  "age": 24,
   "position": "Right Winger",
   "position_short": "RW",
   "preferred_foot": "right",
@@ -60,7 +60,7 @@
     ],
     "value_rank": null,
     "squad_total": 29,
-    "younger_than": 19
+    "younger_than": 16
   },
   "to_club_official_name": "Manchester United",
   "to_club_context": {
