@@ -17,8 +17,8 @@
     "published": "Tue, 24 Nov 2026 20:51:44 GMT",
     "published_iso": "2026-11-24T20:51:44+00:00"
   },
-  "discovered_at": "2026-12-18T08:03:31.830236+00:00",
-  "enriched_at": "2026-12-18T08:04:34.579156+00:00",
+  "discovered_at": "2026-12-18T14:54:47.210804+00:00",
+  "enriched_at": "2026-12-18T14:56:17.774124+00:00",
   "tm_to_club_id": "985",
   "found_in": "local_index",
   "tm_from_club_id": "1148",
@@ -88,5 +88,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "nathan-collins-manchester-united",
-  "rumor_published_at": "2026-12-18T08:04:59.771343+00:00"
+  "rumor_published_at": "2026-12-18T14:56:49.386302+00:00"
 }
