@@ -17,8 +17,8 @@
     "published": "Fri, 11 Dec 2026 22:11:22 GMT",
     "published_iso": "2026-12-11T22:11:22+00:00"
   },
-  "discovered_at": "2026-12-19T18:45:00.191439+00:00",
-  "enriched_at": "2026-12-19T18:46:36.773769+00:00",
+  "discovered_at": "2026-12-19T22:00:13.419634+00:00",
+  "enriched_at": "2026-12-19T22:01:41.818059+00:00",
   "tm_to_club_id": "281",
   "found_in": "local_index",
   "tm_from_club_id": "1148",
@@ -82,5 +82,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "michael-kayode-manchester-city",
-  "rumor_published_at": "2026-12-19T18:47:24.623559+00:00"
+  "rumor_published_at": "2026-12-19T22:02:28.532398+00:00"
 }
