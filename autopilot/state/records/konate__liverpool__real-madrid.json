@@ -19,7 +19,7 @@
     "published_iso": "2026-07-21T18:00:00+03:00"
   },
   "discovered_at": "2026-09-05T20:01:34.606597+00:00",
-  "enriched_at": "2026-12-19T22:01:43.607241+00:00",
+  "enriched_at": "2026-12-20T00:48:49.710575+00:00",
   "tm_to_club_id": "418",
   "tm_player_id": "357119",
   "birth_date": "1999-05-25",
@@ -64,7 +64,7 @@
     ],
     "value_rank": 11,
     "squad_total": 26,
-    "younger_than": 9
+    "younger_than": 10
   },
   "to_club_official_name": "Real Madrid",
   "to_club_context": {
