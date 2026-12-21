@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "kind": "rumour",
+  "entity_id": "roberto-fernandez__unknown__manchester-united",
+  "player": "Roberto Fernandez",
+  "from_club": "",
+  "to_club": "Manchester United",
+  "fee_raw": "",
+  "verdict": "POSSIBLE_DUPLICATE",
+  "verdict_reason": "совпала фамилия с: Enzo Fernández -> Manchester City",
+  "pipeline_state": "NEEDS_REVIEW",
+  "source": {
+    "publisher": "BBC Sport",
+    "tier": "major_media",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
+    "title": "Manchester United are interested in Espanyol striker Roberto Fernandez",
+    "published": "Mon, 21 Dec 2026 20:47:06 GMT",
+    "published_iso": "2026-12-21T20:47:06+00:00"
+  },
+  "discovered_at": "2026-12-21T22:57:06.476151+00:00",
+  "enriched_at": "2026-12-21T22:58:45.795011+00:00",
+  "tm_to_club_id": "985",
+  "block_reason": "AMBIGUOUS_PLAYER",
+  "block_detail": "однофамильцы в наших составах: Valery Fernández, Roberto Fernández, Equi Fernández, Aitor Fernández, Roberto Fernández, Martín Fernández, Dani Fernández, Thiago Fernández, Enzo Fernández, Dro Fernández, Pelayo Fernández, Roberto Fernández, Marcos Fernández, Peque Fernández, Toni Fernández"
+}
