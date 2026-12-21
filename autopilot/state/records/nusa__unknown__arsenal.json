@@ -12,14 +12,15 @@
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
-    "url": "https://www.bbc.co.uk/sport/football/articles/cm8x0grpder5o?at_medium=RSS&at_campaign=rss",
-    "title": "Arsenal and PSG keen on Nusa - Tuesday's gossip",
-    "published": "Mon, 23 Nov 2026 21:41:52 GMT",
-    "published_iso": "2026-11-23T21:41:52+00:00"
+    "url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+    "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+    "published": "Sun, 20 Dec 2026 21:30:14 GMT",
+    "published_iso": "2026-12-20T21:30:14+00:00"
   },
-  "discovered_at": "2026-12-17T19:15:26.513584+00:00",
-  "enriched_at": "2026-12-20T20:43:07.201831+00:00",
+  "discovered_at": "2026-12-21T00:21:02.530889+00:00",
+  "enriched_at": "2026-12-21T00:22:38.561540+00:00",
   "tm_to_club_id": "11",
+  "found_in": "local_index",
   "tm_from_club_id": "23826",
   "tm_player_id": "894914",
   "player_full_name": "Antonio Nusa",
@@ -80,6 +81,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "antonio-nusa-arsenal",
-  "rumor_published_at": "2026-12-17T19:16:54.315370+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-12-21T00:23:13.109886+00:00"
 }

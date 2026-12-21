@@ -18,13 +18,13 @@
     "published_iso": "2026-10-03T20:32:45+00:00"
   },
   "discovered_at": "2026-10-27T18:14:20.725459+00:00",
-  "enriched_at": "2026-12-20T20:42:48.820904+00:00",
+  "enriched_at": "2026-12-21T00:22:18.724823+00:00",
   "tm_to_club_id": "506",
   "tm_from_club_id": "31",
   "tm_player_id": "1086619",
   "player_full_name": "Giovanni Leoni",
   "birth_date": "2006-12-21",
-  "age": 19,
+  "age": 20,
   "position": "Centre-Back",
   "position_short": "CB",
   "preferred_foot": "right",
@@ -61,7 +61,7 @@
     ],
     "value_rank": null,
     "squad_total": 29,
-    "younger_than": 28
+    "younger_than": 27
   },
   "to_club_official_name": "Juventus FC",
   "to_club_context": {
