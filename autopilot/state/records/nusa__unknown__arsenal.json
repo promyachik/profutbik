@@ -18,9 +18,8 @@
     "published_iso": "2026-12-20T21:30:14+00:00"
   },
   "discovered_at": "2026-12-22T03:49:41.293529+00:00",
-  "enriched_at": "2026-12-22T03:51:14.763045+00:00",
+  "enriched_at": "2026-12-22T11:24:15.709437+00:00",
   "tm_to_club_id": "11",
-  "found_in": "local_index",
   "tm_from_club_id": "23826",
   "tm_player_id": "894914",
   "player_full_name": "Antonio Nusa",
@@ -81,5 +80,6 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "antonio-nusa-arsenal",
-  "rumor_published_at": "2026-12-22T03:51:48.623410+00:00"
+  "rumor_published_at": "2026-12-22T03:51:48.623410+00:00",
+  "found_in": "local_index"
 }
