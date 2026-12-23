@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "RETRY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-17T22:14:43+00:00"
   },
   "discovered_at": "2026-10-11T19:41:08.481187+00:00",
-  "enriched_at": "2026-12-23T10:50:57.771809+00:00",
+  "enriched_at": "2026-12-23T18:55:03.736687+00:00",
   "tm_to_club_id": "418",
   "tm_from_club_id": "29",
   "tm_player_id": "661053",
@@ -80,9 +80,8 @@
     "stadium": "Avenida de Concha Espina 1",
     "city": "Madrid"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_PLAYER_UNAVAILABLE",
+  "block_detail": "The read operation timed out",
   "rumor_slug": "jarrad-branthwaite-real-madrid",
-  "rumor_published_at": "2026-10-11T19:43:55.929753+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-10-11T19:43:55.929753+00:00"
 }

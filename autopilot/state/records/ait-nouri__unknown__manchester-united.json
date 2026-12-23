@@ -18,7 +18,7 @@
     "published_iso": "2026-11-03T22:55:00+00:00"
   },
   "discovered_at": "2026-11-27T14:55:01.748973+00:00",
-  "enriched_at": "2026-12-23T10:49:11.766384+00:00",
+  "enriched_at": "2026-12-23T17:59:23.115551+00:00",
   "tm_to_club_id": "985",
   "tm_from_club_id": "281",
   "tm_player_id": "578391",
@@ -66,22 +66,7 @@
     "younger_than": 14
   },
   "to_club_official_name": "Manchester United",
-  "to_club_context": {
-    "squad_size": 29,
-    "average_age": "26.5",
-    "squad_value": {
-      "prefix": "€",
-      "content": "804.78",
-      "suffix": "M"
-    },
-    "average_player_value": {
-      "prefix": "€",
-      "content": "27.75",
-      "suffix": "M"
-    },
-    "stadium": "Sir Matt Busby Way",
-    "city": "Manchester"
-  },
+  "to_club_context": {},
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "rayan-ait-nouri-manchester-united",

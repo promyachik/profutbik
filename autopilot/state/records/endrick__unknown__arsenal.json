@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "RETRY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-11-10T23:08:35+00:00"
   },
   "discovered_at": "2026-12-04T18:56:21.881963+00:00",
-  "enriched_at": "2026-12-23T10:50:29.779751+00:00",
+  "enriched_at": "2026-12-23T18:42:56.442416+00:00",
   "tm_to_club_id": "11",
   "tm_from_club_id": "418",
   "tm_player_id": "971570",
@@ -82,9 +82,8 @@
     "stadium": "Highbury House, 75 Drayton Park",
     "city": "London"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_PLAYER_UNAVAILABLE",
+  "block_detail": "The read operation timed out",
   "rumor_slug": "endrick-arsenal",
-  "rumor_published_at": "2026-12-04T18:58:05.520524+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-12-04T18:58:05.520524+00:00"
 }

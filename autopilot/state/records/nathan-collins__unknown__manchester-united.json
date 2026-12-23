@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "RETRY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-11-24T20:51:44+00:00"
   },
   "discovered_at": "2026-12-18T19:40:31.329671+00:00",
-  "enriched_at": "2026-12-23T10:51:17.211724+00:00",
+  "enriched_at": "2026-12-23T19:08:26.626718+00:00",
   "tm_to_club_id": "985",
   "tm_from_club_id": "1148",
   "tm_player_id": "469050",
@@ -84,9 +84,8 @@
     "stadium": "Sir Matt Busby Way",
     "city": "Manchester"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_PLAYER_UNAVAILABLE",
+  "block_detail": "The read operation timed out",
   "rumor_slug": "nathan-collins-manchester-united",
-  "rumor_published_at": "2026-12-18T19:42:44.342023+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-12-18T19:42:44.342023+00:00"
 }

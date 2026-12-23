@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "RETRY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,10 +18,10 @@
     "published_iso": "2026-09-04T10:44:37+00:00"
   },
   "discovered_at": "2026-09-05T11:51:40.616800+00:00",
-  "enriched_at": "2026-12-23T10:51:08.814067+00:00",
+  "enriched_at": "2026-12-23T19:05:31.018561+00:00",
   "tm_to_club_id": "31",
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_PLAYER_UNAVAILABLE",
+  "block_detail": "The read operation timed out",
   "tm_from_club_id": "1237",
   "tm_player_id": "1012534",
   "player_full_name": "Yankuba Minteh",
@@ -81,6 +81,5 @@
   },
   "rumor_slug": "yankuba-minteh-liverpool",
   "rumor_slug_override": "yankuba-minteh-liverpool",
-  "rumor_published_at": "2026-09-05T20:18:47.772484+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-09-05T20:18:47.772484+00:00"
 }

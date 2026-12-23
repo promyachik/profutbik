@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "RETRY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-27T21:19:02+00:00"
   },
   "discovered_at": "2026-10-21T18:14:01.324934+00:00",
-  "enriched_at": "2026-12-23T10:50:34.840838+00:00",
+  "enriched_at": "2026-12-23T18:44:36.688698+00:00",
   "tm_to_club_id": "131",
   "tm_from_club_id": "631",
   "tm_player_id": "1056993",
@@ -79,9 +79,8 @@
     "stadium": "Avinguda Arístides Maillol ",
     "city": "Barcelona"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_PLAYER_UNAVAILABLE",
+  "block_detail": "The read operation timed out",
   "rumor_slug": "estevao-barcelona",
-  "rumor_published_at": "2026-10-21T18:16:12.175035+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-10-21T18:16:12.175035+00:00"
 }

@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "RETRY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-11-02T22:24:56+00:00"
   },
   "discovered_at": "2026-11-26T13:47:24.774013+00:00",
-  "enriched_at": "2026-12-23T10:51:06.165970+00:00",
+  "enriched_at": "2026-12-23T19:00:29.973081+00:00",
   "tm_to_club_id": "11",
   "tm_from_club_id": "989",
   "tm_player_id": "955357",
@@ -78,9 +78,8 @@
     "stadium": "Highbury House, 75 Drayton Park",
     "city": "London"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_PLAYER_UNAVAILABLE",
+  "block_detail": "The read operation timed out",
   "rumor_slug": "junior-kroupi-arsenal",
-  "rumor_published_at": "2026-11-26T13:49:27.294399+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-11-26T13:49:27.294399+00:00"
 }

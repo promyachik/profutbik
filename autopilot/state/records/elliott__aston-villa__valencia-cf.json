@@ -8,7 +8,7 @@
   "to_club": "Valencia CF",
   "fee_raw": "",
   "verdict": "DUPLICATE_EXISTING",
-  "pipeline_state": "SKIPPED_DUPLICATE",
+  "pipeline_state": "RETRY",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.562422+00:00",
-  "enriched_at": "2026-12-23T10:50:27.122179+00:00",
+  "enriched_at": "2026-12-23T18:42:31.400787+00:00",
   "tm_to_club_id": "1049",
   "tm_player_id": "565822",
   "birth_date": "2003-04-04",
@@ -78,6 +78,6 @@
     "city": "Valencia"
   },
   "verdict_reason": "TM ID 565822 уже на сайте: harvey-elliott-valencia-cf",
-  "block_reason": "",
-  "block_detail": ""
+  "block_reason": "TM_SQUAD_UNAVAILABLE",
+  "block_detail": "The read operation timed out"
 }
