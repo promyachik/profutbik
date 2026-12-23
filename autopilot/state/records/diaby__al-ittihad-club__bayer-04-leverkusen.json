@@ -8,7 +8,7 @@
   "to_club": "Bayer 04 Leverkusen",
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "ENRICHED",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.553242+00:00",
-  "enriched_at": "2026-12-23T18:38:52.947301+00:00",
+  "enriched_at": "2026-12-23T22:52:21.818450+00:00",
   "tm_to_club_id": "15",
   "tm_player_id": "395516",
   "birth_date": "1999-07-07",
@@ -81,6 +81,6 @@
     "city": "Leverkusen"
   },
   "verdict_reason": "",
-  "block_reason": "PLAYER_NOT_IN_DESTINATION_SQUAD",
-  "block_detail": "Diaby не числится в составе Bayer 04 Leverkusen на Transfermarkt - переход не подтверждён"
+  "block_reason": "",
+  "block_detail": ""
 }

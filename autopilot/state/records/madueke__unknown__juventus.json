@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "RETRY",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-10-05T20:38:51+00:00"
   },
   "discovered_at": "2026-10-29T18:24:09.753208+00:00",
-  "enriched_at": "2026-12-23T19:02:10.281308+00:00",
+  "enriched_at": "2026-12-23T22:56:05.368743+00:00",
   "tm_to_club_id": "506",
   "tm_from_club_id": "11",
   "tm_player_id": "503987",
@@ -78,8 +78,9 @@
     "stadium": "Via Druento, 175",
     "city": "Torino"
   },
-  "block_reason": "TM_SQUAD_UNAVAILABLE",
-  "block_detail": "The read operation timed out",
+  "block_reason": "",
+  "block_detail": "",
   "rumor_slug": "noni-madueke-juventus",
-  "rumor_published_at": "2026-10-29T18:26:22.922868+00:00"
+  "rumor_published_at": "2026-10-29T18:26:22.922868+00:00",
+  "found_in": "local_index"
 }

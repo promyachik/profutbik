@@ -8,7 +8,7 @@
   "fee_raw": "£51m",
   "verdict": "DUPLICATE_EXISTING",
   "verdict_reason": "TM ID 724129 уже на сайте: matias-fernandez-pardo-newcastle",
-  "pipeline_state": "RETRY",
+  "pipeline_state": "SKIPPED_DUPLICATE",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T14:01:47+00:00"
   },
   "discovered_at": "2026-09-01T16:50:00.931411+00:00",
-  "enriched_at": "2026-12-23T18:46:42.426710+00:00",
+  "enriched_at": "2026-12-23T22:53:23.766142+00:00",
   "tm_to_club_id": "762",
   "tm_player_id": "724129",
   "player_full_name": "Matias Fernandez-Pardo",
@@ -51,14 +51,13 @@
   "transfer_date": "2026-09-01",
   "national_team_debut": "",
   "squad_analysis": {
-    "same_position_count": 2,
+    "same_position_count": 1,
     "same_position_names": [
-      "William Osula",
       "Yoane Wissa"
     ],
     "value_rank": 4,
-    "squad_total": 25,
-    "younger_than": 19
+    "squad_total": 22,
+    "younger_than": 17
   },
   "to_club_official_name": "Newcastle United",
   "to_club_context": {

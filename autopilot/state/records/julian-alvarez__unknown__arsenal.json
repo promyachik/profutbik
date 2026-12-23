@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "RETRY",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T05:43:23+00:00"
   },
   "discovered_at": "2026-09-24T19:57:18.288038+00:00",
-  "enriched_at": "2026-12-23T18:56:44.271678+00:00",
+  "enriched_at": "2026-12-23T22:55:39.510284+00:00",
   "tm_to_club_id": "11",
   "tm_from_club_id": "13",
   "tm_player_id": "576024",
@@ -82,8 +82,9 @@
     "stadium": "Highbury House, 75 Drayton Park",
     "city": "London"
   },
-  "block_reason": "TM_PLAYER_UNAVAILABLE",
-  "block_detail": "The read operation timed out",
+  "block_reason": "",
+  "block_detail": "",
   "rumor_slug": "julian-alvarez-arsenal",
-  "rumor_published_at": "2026-09-24T19:58:52.542858+00:00"
+  "rumor_published_at": "2026-09-24T19:58:52.542858+00:00",
+  "found_in": "local_index"
 }
