@@ -17,8 +17,8 @@
     "published": "Tue, 15 Dec 2026 22:28:00 GMT",
     "published_iso": "2026-12-15T22:28:00+00:00"
   },
-  "discovered_at": "2026-12-24T03:09:10.181705+00:00",
-  "enriched_at": "2026-12-24T03:14:31.246566+00:00",
+  "discovered_at": "2026-12-24T10:10:46.165491+00:00",
+  "enriched_at": "2026-12-24T10:12:38.914346+00:00",
   "tm_to_club_id": "31",
   "found_in": "local_index",
   "tm_from_club_id": "762",
@@ -88,5 +88,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "joe-willock-liverpool",
-  "rumor_published_at": "2026-12-24T03:14:39.211790+00:00"
+  "rumor_published_at": "2026-12-24T10:12:48.786713+00:00"
 }
