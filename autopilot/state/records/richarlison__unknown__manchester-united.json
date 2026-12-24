@@ -18,11 +18,10 @@
     "published_iso": "2026-11-29T21:16:24+00:00"
   },
   "discovered_at": "2026-12-23T17:51:33.690976+00:00",
-  "enriched_at": "2026-12-23T22:57:15.750539+00:00",
+  "enriched_at": "2026-12-24T03:14:10.786852+00:00",
   "tm_to_club_id": "985",
   "block_reason": "",
   "block_detail": "",
-  "found_in": "local_index",
   "tm_from_club_id": "148",
   "tm_player_id": "378710",
   "player_full_name": "Richarlison",
@@ -86,5 +85,6 @@
     "city": "Manchester"
   },
   "rumor_slug": "richarlison-manchester-united",
-  "rumor_published_at": "2026-12-23T23:01:19.181146+00:00"
+  "rumor_published_at": "2026-12-23T23:01:19.181146+00:00",
+  "found_in": "local_index"
 }

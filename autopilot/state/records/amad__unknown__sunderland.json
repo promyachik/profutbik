@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "RETRY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -17,9 +17,9 @@
     "published": "Tue, 22 Dec 2026 21:18:22 GMT",
     "published_iso": "2026-12-22T21:18:22+00:00"
   },
-  "discovered_at": "2026-12-23T22:49:12.829253+00:00",
-  "enriched_at": "2026-12-23T22:50:51.015423+00:00",
+  "discovered_at": "2026-12-24T03:09:09.502188+00:00",
+  "enriched_at": "2026-12-24T03:10:00.082570+00:00",
   "tm_to_club_id": "289",
-  "block_reason": "RUMOUR_PLAYER_UNKNOWN",
-  "block_detail": "Amad не найден ни в составе Sunderland, ни в наших 148 составах — личность не подтверждена"
+  "block_reason": "TM_SQUAD_UNAVAILABLE",
+  "block_detail": "The read operation timed out"
 }
