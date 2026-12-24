@@ -17,8 +17,8 @@
     "published": "Wed, 16 Dec 2026 23:24:15 GMT",
     "published_iso": "2026-12-16T23:24:15+00:00"
   },
-  "discovered_at": "2026-12-24T10:10:46.164850+00:00",
-  "enriched_at": "2026-12-24T10:12:31.641754+00:00",
+  "discovered_at": "2026-12-24T17:25:41.056441+00:00",
+  "enriched_at": "2026-12-24T17:27:30.590209+00:00",
   "tm_to_club_id": "985",
   "found_in": "local_index",
   "tm_from_club_id": "16",
@@ -84,5 +84,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "nico-schlotterbeck-manchester-united",
-  "rumor_published_at": "2026-12-24T10:12:48.785100+00:00"
+  "rumor_published_at": "2026-12-24T17:27:52.564279+00:00"
 }
