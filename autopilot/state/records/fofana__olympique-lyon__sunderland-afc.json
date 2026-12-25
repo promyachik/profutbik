@@ -8,7 +8,7 @@
   "to_club": "Sunderland AFC",
   "fee_raw": "",
   "verdict": "DUPLICATE_EXISTING",
-  "pipeline_state": "SKIPPED_DUPLICATE",
+  "pipeline_state": "NEEDS_REVIEW",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.549950+00:00",
-  "enriched_at": "2026-12-24T22:11:03.531775+00:00",
+  "enriched_at": "2026-12-25T02:46:34.067170+00:00",
   "tm_to_club_id": "289",
   "tm_player_id": "743386",
   "birth_date": "2005-03-31",
@@ -78,6 +78,6 @@
     "city": "Sunderland"
   },
   "verdict_reason": "TM ID 743386 уже на сайте: malick-fofana-sunderland-afc",
-  "block_reason": "",
-  "block_detail": ""
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Sunderland AFC' не найден в справочнике TM"
 }

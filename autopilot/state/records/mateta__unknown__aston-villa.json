@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-26T09:07:26+00:00"
   },
   "discovered_at": "2026-09-18T19:09:33.452739+00:00",
-  "enriched_at": "2026-12-24T22:11:19.432584+00:00",
+  "enriched_at": "2026-12-25T02:46:39.428145+00:00",
   "tm_to_club_id": "405",
   "tm_from_club_id": "873",
   "tm_player_id": "420002",
@@ -83,9 +83,8 @@
     "stadium": "Villa Park",
     "city": "Birmingham"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Aston Villa' не найден в справочнике TM",
   "rumor_slug": "jean-philippe-mateta-aston-villa",
-  "rumor_published_at": "2026-09-18T19:11:44.312486+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-09-18T19:11:44.312486+00:00"
 }

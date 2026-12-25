@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-28T21:10:44+00:00"
   },
   "discovered_at": "2026-10-22T19:25:09.452255+00:00",
-  "enriched_at": "2026-12-24T22:10:09.805545+00:00",
+  "enriched_at": "2026-12-25T02:46:19.820082+00:00",
   "tm_to_club_id": "11",
   "tm_from_club_id": "720",
   "tm_player_id": "877139",
@@ -78,9 +78,8 @@
     "stadium": "Highbury House, 75 Drayton Park",
     "city": "London"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Arsenal' не найден в справочнике TM",
   "rumor_slug": "alberto-costa-arsenal",
-  "rumor_published_at": "2026-10-22T19:26:41.484613+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-10-22T19:26:41.484613+00:00"
 }

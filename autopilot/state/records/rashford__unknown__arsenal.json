@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-28T20:48:59+00:00"
   },
   "discovered_at": "2026-09-21T20:59:06.879716+00:00",
-  "enriched_at": "2026-12-24T22:12:25.391849+00:00",
+  "enriched_at": "2026-12-25T02:46:46.136632+00:00",
   "tm_to_club_id": "11",
   "tm_from_club_id": "985",
   "tm_player_id": "258923",
@@ -81,9 +81,8 @@
     "stadium": "Highbury House, 75 Drayton Park",
     "city": "London"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Arsenal' не найден в справочнике TM",
   "rumor_slug": "marcus-rashford-arsenal",
-  "rumor_published_at": "2026-09-21T21:00:39.293818+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-09-21T21:00:39.293818+00:00"
 }

@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-11-21T20:35:12+00:00"
   },
   "discovered_at": "2026-12-15T16:59:30.542294+00:00",
-  "enriched_at": "2026-12-24T22:10:33.401817+00:00",
+  "enriched_at": "2026-12-25T02:46:27.407353+00:00",
   "tm_to_club_id": "5",
   "tm_from_club_id": "985",
   "tm_player_id": "240306",
@@ -81,9 +81,8 @@
     "stadium": "Via Aldo Rossi 8",
     "city": "Milano"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'AC Milan' не найден в справочнике TM",
   "rumor_slug": "bruno-fernandes-ac-milan",
-  "rumor_published_at": "2026-12-15T17:01:15.963412+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-12-15T17:01:15.963412+00:00"
 }

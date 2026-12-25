@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-08T20:45:07+00:00"
   },
   "discovered_at": "2026-10-02T16:48:45.845116+00:00",
-  "enriched_at": "2026-12-24T22:12:31.244961+00:00",
+  "enriched_at": "2026-12-25T02:46:46.150340+00:00",
   "tm_to_club_id": "31",
   "tm_from_club_id": "762",
   "tm_player_id": "521964",
@@ -80,9 +80,8 @@
     "stadium": "Anfield Road",
     "city": "Liverpool"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Liverpool' не найден в справочнике TM",
   "rumor_slug": "malick-thiaw-liverpool",
-  "rumor_published_at": "2026-10-02T16:51:05.036520+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-10-02T16:51:05.036520+00:00"
 }

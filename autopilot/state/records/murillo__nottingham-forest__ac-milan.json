@@ -8,7 +8,7 @@
   "to_club": "AC Milan",
   "fee_raw": "€55 млн",
   "verdict": "NEW_CANDIDATE",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "adopted_from_page": "murillo-ac-milan-interest",
   "rumor_slug_override": "murillo-ac-milan-interest",
   "source": {
@@ -19,7 +19,7 @@
     "published_iso": "2026-07-19T14:00:00+03:00"
   },
   "discovered_at": "2026-09-05T20:01:34.608725+00:00",
-  "enriched_at": "2026-12-24T22:11:23.264164+00:00",
+  "enriched_at": "2026-12-25T02:46:42.155619+00:00",
   "tm_to_club_id": "5",
   "tm_from_club_id": "703",
   "tm_player_id": "1005649",
@@ -81,9 +81,8 @@
     "city": "Milano"
   },
   "verdict_reason": "",
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'AC Milan' не найден в справочнике TM",
   "rumor_slug": "murillo-ac-milan-interest",
-  "rumor_published_at": "2026-09-05T20:18:48.300077+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-09-05T20:18:48.300077+00:00"
 }

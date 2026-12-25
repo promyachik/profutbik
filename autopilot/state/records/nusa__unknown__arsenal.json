@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-12-20T21:30:14+00:00"
   },
   "discovered_at": "2026-12-22T03:49:41.293529+00:00",
-  "enriched_at": "2026-12-24T22:12:14.438973+00:00",
+  "enriched_at": "2026-12-25T02:46:43.456359+00:00",
   "tm_to_club_id": "11",
   "tm_from_club_id": "23826",
   "tm_player_id": "894914",
@@ -77,9 +77,8 @@
     "stadium": "Highbury House, 75 Drayton Park",
     "city": "London"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Arsenal' не найден в справочнике TM",
   "rumor_slug": "antonio-nusa-arsenal",
-  "rumor_published_at": "2026-12-22T03:51:48.623410+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-12-22T03:51:48.623410+00:00"
 }

@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-10-27T21:10:47+00:00"
   },
   "discovered_at": "2026-11-20T17:11:52.734418+00:00",
-  "enriched_at": "2026-12-24T22:11:12.871698+00:00",
+  "enriched_at": "2026-12-25T02:46:38.170460+00:00",
   "tm_to_club_id": "31",
   "tm_from_club_id": "79",
   "tm_player_id": "924117",
@@ -80,9 +80,8 @@
     "stadium": "Anfield Road",
     "city": "Liverpool"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Liverpool' не найден в справочнике TM",
   "rumor_slug": "finn-jeltsch-liverpool",
-  "rumor_published_at": "2026-11-20T17:14:04.984146+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-11-20T17:14:04.984146+00:00"
 }

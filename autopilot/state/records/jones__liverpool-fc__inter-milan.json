@@ -8,7 +8,7 @@
   "to_club": "Inter Milan",
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
-  "pipeline_state": "ENRICHED",
+  "pipeline_state": "NEEDS_REVIEW",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-21T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.546610+00:00",
-  "enriched_at": "2026-12-24T22:11:13.136076+00:00",
+  "enriched_at": "2026-12-25T02:46:38.172206+00:00",
   "tm_to_club_id": "46",
   "tm_player_id": "433188",
   "birth_date": "2001-01-30",
@@ -83,6 +83,6 @@
     "city": "Milano"
   },
   "verdict_reason": "",
-  "block_reason": "",
-  "block_detail": ""
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Inter Milan' не найден в справочнике TM"
 }

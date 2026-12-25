@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "DUPLICATE_EXISTING",
   "verdict_reason": "TM ID 623570 уже на сайте: iliman-ndiaye-manchester-city",
-  "pipeline_state": "SKIPPED_DUPLICATE",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-27T21:33:44+00:00"
   },
   "discovered_at": "2026-09-20T19:42:07.839196+00:00",
-  "enriched_at": "2026-12-24T22:11:12.420461+00:00",
+  "enriched_at": "2026-12-25T02:46:38.158522+00:00",
   "tm_to_club_id": "281",
   "tm_player_id": "623570",
   "player_full_name": "Iliman Ndiaye",
@@ -75,5 +75,7 @@
     },
     "stadium": "Etihad Stadium, Etihad Campus",
     "city": "Manchester"
-  }
+  },
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Manchester City' не найден в справочнике TM"
 }

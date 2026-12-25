@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-17T09:12:54+00:00"
   },
   "discovered_at": "2026-09-09T19:26:54.979025+00:00",
-  "enriched_at": "2026-12-24T22:11:19.198978+00:00",
+  "enriched_at": "2026-12-25T02:46:39.427026+00:00",
   "tm_to_club_id": "418",
   "tm_from_club_id": "11",
   "tm_player_id": "423440",
@@ -81,9 +81,8 @@
     "stadium": "Avenida de Concha Espina 1",
     "city": "Madrid"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Real Madrid' не найден в справочнике TM",
   "rumor_slug": "martin-zubimendi-real-madrid",
-  "rumor_published_at": "2026-09-09T19:28:24.486563+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-09-09T19:28:24.486563+00:00"
 }

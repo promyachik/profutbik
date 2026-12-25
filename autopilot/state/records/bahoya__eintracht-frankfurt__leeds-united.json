@@ -8,7 +8,7 @@
   "to_club": "Leeds United",
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
-  "pipeline_state": "ENRICHED",
+  "pipeline_state": "NEEDS_REVIEW",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.555556+00:00",
-  "enriched_at": "2026-12-24T22:10:24.744853+00:00",
+  "enriched_at": "2026-12-25T02:46:24.688114+00:00",
   "tm_to_club_id": "399",
   "tm_player_id": "939964",
   "birth_date": "2005-05-07",
@@ -76,6 +76,6 @@
     "city": "Leeds"
   },
   "verdict_reason": "",
-  "block_reason": "",
-  "block_detail": ""
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Leeds United' не найден в справочнике TM"
 }

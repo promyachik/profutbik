@@ -8,7 +8,7 @@
   "fee_raw": "£51m",
   "verdict": "DUPLICATE_EXISTING",
   "verdict_reason": "TM ID 724129 уже на сайте: matias-fernandez-pardo-newcastle",
-  "pipeline_state": "SKIPPED_DUPLICATE",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T14:01:47+00:00"
   },
   "discovered_at": "2026-09-01T16:50:00.931411+00:00",
-  "enriched_at": "2026-12-24T22:11:00.291271+00:00",
+  "enriched_at": "2026-12-25T02:46:34.064882+00:00",
   "tm_to_club_id": "762",
   "tm_player_id": "724129",
   "player_full_name": "Matias Fernandez-Pardo",
@@ -77,6 +77,6 @@
     "stadium": "St. James' Park",
     "city": "Newcastle upon Tyne"
   },
-  "block_reason": "TM_SQUAD_UNAVAILABLE",
-  "block_detail": "The read operation timed out"
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Newcastle' не найден в справочнике TM"
 }

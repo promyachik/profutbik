@@ -8,7 +8,7 @@
   "fee_raw": "£123m",
   "verdict": "DUPLICATE_EXISTING",
   "verdict_reason": "TM ID 708265 уже на сайте: bradley-barcola-liverpool",
-  "pipeline_state": "SKIPPED_DUPLICATE",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-31T13:01:22+00:00"
   },
   "discovered_at": "2026-09-01T16:50:00.935877+00:00",
-  "enriched_at": "2026-12-24T22:10:28.647720+00:00",
+  "enriched_at": "2026-12-25T02:46:25.872704+00:00",
   "tm_to_club_id": "31",
   "tm_player_id": "708265",
   "player_full_name": "Bradley Barcola",
@@ -77,5 +77,7 @@
     },
     "stadium": "Anfield Road",
     "city": "Liverpool"
-  }
+  },
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Liverpool' не найден в справочнике TM"
 }

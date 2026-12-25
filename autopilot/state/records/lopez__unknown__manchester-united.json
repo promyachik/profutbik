@@ -18,8 +18,8 @@
     "published_iso": "2026-10-30T23:08:16+00:00"
   },
   "discovered_at": "2026-11-23T10:39:30.153674+00:00",
-  "enriched_at": "2026-12-24T22:11:18.575112+00:00",
+  "enriched_at": "2026-12-25T02:46:39.424608+00:00",
   "tm_to_club_id": "985",
-  "block_reason": "AMBIGUOUS_PLAYER",
-  "block_detail": "однофамильцы в наших составах: Fermín López, Carlos López, Maxime Lopez, Unai López, Diego López"
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Manchester United' не найден в справочнике TM"
 }

@@ -17,9 +17,8 @@
     "published": "Tue, 22 Dec 2026 21:18:22 GMT",
     "published_iso": "2026-12-22T21:18:22+00:00"
   },
-  "discovered_at": "2026-12-24T22:10:00.802426+00:00",
-  "enriched_at": "2026-12-24T22:10:14.348158+00:00",
-  "tm_to_club_id": "289",
-  "block_reason": "RUMOUR_PLAYER_UNKNOWN",
-  "block_detail": "Amad не найден ни в составе Sunderland, ни в наших 148 составах — личность не подтверждена"
+  "discovered_at": "2026-12-25T02:44:31.860995+00:00",
+  "enriched_at": "2026-12-25T02:46:19.822865+00:00",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Sunderland' не найден в справочнике TM"
 }

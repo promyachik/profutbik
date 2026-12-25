@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-28T20:48:59+00:00"
   },
   "discovered_at": "2026-09-11T09:05:29.746578+00:00",
-  "enriched_at": "2026-12-24T22:11:17.991247+00:00",
+  "enriched_at": "2026-12-25T02:46:39.379165+00:00",
   "tm_to_club_id": "631",
   "tm_from_club_id": "162",
   "tm_player_id": "918969",
@@ -79,9 +79,8 @@
     "stadium": "Fulham Road",
     "city": "London"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Chelsea' не найден в справочнике TM",
   "rumor_slug": "lamine-camara-chelsea",
-  "rumor_published_at": "2026-09-11T09:07:23.676301+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-09-11T09:07:23.676301+00:00"
 }

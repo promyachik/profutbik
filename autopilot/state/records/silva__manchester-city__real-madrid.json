@@ -8,7 +8,7 @@
   "to_club": "Real Madrid",
   "fee_raw": "€22 млн",
   "verdict": "DUPLICATE_EXISTING",
-  "pipeline_state": "SKIPPED_DUPLICATE",
+  "pipeline_state": "NEEDS_REVIEW",
   "adopted_from_page": "bernardo-silva-real-madrid-agreement",
   "rumor_slug_override": "bernardo-silva-real-madrid-agreement",
   "source": {
@@ -19,7 +19,7 @@
     "published_iso": "2026-07-20T20:00:00+03:00"
   },
   "discovered_at": "2026-09-05T20:01:34.605468+00:00",
-  "enriched_at": "2026-12-24T22:12:29.565045+00:00",
+  "enriched_at": "2026-12-25T02:46:46.146412+00:00",
   "tm_to_club_id": "418",
   "promoted_from_agreement_at": "2026-09-05T20:04:13.144845+00:00",
   "promotion_evidence": "числится в составе Real Madrid на Transfermarkt",
@@ -84,6 +84,6 @@
     "city": "Madrid"
   },
   "verdict_reason": "TM ID 241641 уже на сайте: bernardo-silva-real-madrid",
-  "block_reason": "",
-  "block_detail": ""
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Real Madrid' не найден в справочнике TM"
 }

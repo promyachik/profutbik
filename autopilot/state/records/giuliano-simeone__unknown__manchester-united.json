@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-10-12T20:49:48+00:00"
   },
   "discovered_at": "2026-11-05T15:45:39.944798+00:00",
-  "enriched_at": "2026-12-24T22:11:10.559602+00:00",
+  "enriched_at": "2026-12-25T02:46:36.663072+00:00",
   "tm_to_club_id": "985",
   "tm_from_club_id": "13",
   "tm_player_id": "742201",
@@ -79,9 +79,8 @@
     "stadium": "Sir Matt Busby Way",
     "city": "Manchester"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Manchester United' не найден в справочнике TM",
   "rumor_slug": "giuliano-simeone-manchester-united",
-  "rumor_published_at": "2026-11-05T15:47:50.859883+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-11-05T15:47:50.859883+00:00"
 }

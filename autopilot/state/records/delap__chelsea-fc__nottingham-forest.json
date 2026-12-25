@@ -8,7 +8,7 @@
   "to_club": "Nottingham Forest",
   "fee_raw": "",
   "verdict": "DUPLICATE_EXISTING",
-  "pipeline_state": "SKIPPED_DUPLICATE",
+  "pipeline_state": "NEEDS_REVIEW",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-27T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.551988+00:00",
-  "enriched_at": "2026-12-24T22:10:45.857982+00:00",
+  "enriched_at": "2026-12-25T02:46:30.254801+00:00",
   "tm_to_club_id": "703",
   "tm_player_id": "610849",
   "birth_date": "2003-02-08",
@@ -78,6 +78,6 @@
     "city": "West Bridgford"
   },
   "verdict_reason": "TM ID 610849 уже на сайте: liam-delap-nottingham-forest",
-  "block_reason": "",
-  "block_detail": ""
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Nottingham Forest' не найден в справочнике TM"
 }

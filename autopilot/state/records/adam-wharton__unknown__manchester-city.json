@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-04T21:07:33+00:00"
   },
   "discovered_at": "2026-09-28T19:36:43.354379+00:00",
-  "enriched_at": "2026-12-24T22:10:01.400897+00:00",
+  "enriched_at": "2026-12-25T02:46:19.815805+00:00",
   "tm_to_club_id": "281",
   "tm_from_club_id": "873",
   "tm_player_id": "744149",
@@ -78,9 +78,8 @@
     "stadium": "Etihad Stadium, Etihad Campus",
     "city": "Manchester"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Manchester City' не найден в справочнике TM",
   "rumor_slug": "adam-wharton-manchester-city",
-  "rumor_published_at": "2026-09-28T19:38:24.692530+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-09-28T19:38:24.692530+00:00"
 }

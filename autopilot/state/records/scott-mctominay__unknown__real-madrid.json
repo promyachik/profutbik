@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-10-08T21:10:23+00:00"
   },
   "discovered_at": "2026-11-01T22:45:16.498589+00:00",
-  "enriched_at": "2026-12-24T22:12:29.322201+00:00",
+  "enriched_at": "2026-12-25T02:46:46.144765+00:00",
   "tm_to_club_id": "418",
   "tm_from_club_id": "6195",
   "tm_player_id": "315969",
@@ -83,9 +83,8 @@
     "stadium": "Avenida de Concha Espina 1",
     "city": "Madrid"
   },
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Real Madrid' не найден в справочнике TM",
   "rumor_slug": "scott-mctominay-real-madrid",
-  "rumor_published_at": "2026-11-01T22:46:50.311324+00:00",
-  "found_in": "local_index"
+  "rumor_published_at": "2026-11-01T22:46:50.311324+00:00"
 }

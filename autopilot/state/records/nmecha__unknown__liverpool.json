@@ -18,8 +18,8 @@
     "published_iso": "2026-10-19T22:01:39+00:00"
   },
   "discovered_at": "2026-11-12T16:13:08.880929+00:00",
-  "enriched_at": "2026-12-24T22:12:12.793337+00:00",
+  "enriched_at": "2026-12-25T02:46:43.455155+00:00",
   "tm_to_club_id": "31",
-  "block_reason": "AMBIGUOUS_PLAYER",
-  "block_detail": "однофамильцы в наших составах: Felix Nmecha, Lukas Nmecha"
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Liverpool' не найден в справочнике TM"
 }

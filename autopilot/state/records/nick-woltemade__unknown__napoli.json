@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "DUPLICATE_EXISTING",
   "verdict_reason": "TM ID 455661 уже на сайте: nick-woltemade-juventus",
-  "pipeline_state": "SKIPPED_DUPLICATE",
+  "pipeline_state": "NEEDS_REVIEW",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-29T21:19:11+00:00"
   },
   "discovered_at": "2026-09-22T18:46:41.399771+00:00",
-  "enriched_at": "2026-12-24T22:12:08.515361+00:00",
+  "enriched_at": "2026-12-25T02:46:43.402067+00:00",
   "tm_to_club_id": "6195",
   "tm_from_club_id": "506",
   "tm_player_id": "455661",
@@ -83,7 +83,6 @@
     "stadium": "Via del Maio di Porto 9",
     "city": "Napoli"
   },
-  "block_reason": "TM_PLAYER_UNAVAILABLE",
-  "block_detail": "The read operation timed out",
-  "found_in": "local_index"
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Napoli' не найден в справочнике TM"
 }

@@ -8,7 +8,7 @@
   "to_club": "Real Madrid",
   "fee_raw": "€50 млн",
   "verdict": "NEW_CANDIDATE",
-  "pipeline_state": "PUBLISHED_AS_RUMOR",
+  "pipeline_state": "NEEDS_REVIEW",
   "adopted_from_page": "ibrahima-konate-real-madrid-rumor",
   "rumor_slug_override": "ibrahima-konate-real-madrid-rumor",
   "source": {
@@ -19,7 +19,7 @@
     "published_iso": "2026-07-21T18:00:00+03:00"
   },
   "discovered_at": "2026-09-05T20:01:34.606597+00:00",
-  "enriched_at": "2026-12-24T22:11:17.862545+00:00",
+  "enriched_at": "2026-12-25T02:46:39.377446+00:00",
   "tm_to_club_id": "418",
   "tm_player_id": "357119",
   "birth_date": "1999-05-25",
@@ -84,8 +84,8 @@
     "city": "Madrid"
   },
   "verdict_reason": "",
-  "block_reason": "",
-  "block_detail": "",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Real Madrid' не найден в справочнике TM",
   "rumor_slug": "ibrahima-konate-real-madrid-rumor",
   "rumor_published_at": "2026-09-05T20:18:45.155755+00:00"
 }
