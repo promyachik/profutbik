@@ -18,7 +18,7 @@
     "published_iso": "2026-10-19T22:01:39+00:00"
   },
   "discovered_at": "2026-11-12T16:13:08.880929+00:00",
-  "enriched_at": "2026-12-25T17:22:47.295174+00:00",
+  "enriched_at": "2026-12-25T22:21:04.665508+00:00",
   "tm_to_club_id": "31",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'Liverpool' не найден в справочнике TM"

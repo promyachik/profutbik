@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "RETRY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-18T21:02:44+00:00"
   },
   "discovered_at": "2026-09-11T21:54:24.569747+00:00",
-  "enriched_at": "2026-12-25T17:22:34.297821+00:00",
+  "enriched_at": "2026-12-25T22:17:11.473098+00:00",
   "tm_to_club_id": "1114",
   "tm_from_club_id": "27",
   "tm_player_id": "132098",
@@ -82,8 +82,7 @@
     "stadium": "",
     "city": "Riyadh"
   },
-  "block_reason": "слух не публикуется",
-  "block_detail": "не определены API-Football id клубов",
-  "rumor_attempts": 443,
-  "found_in": "local_index"
+  "block_reason": "TM_PLAYER_UNAVAILABLE",
+  "block_detail": "The read operation timed out",
+  "rumor_attempts": 443
 }

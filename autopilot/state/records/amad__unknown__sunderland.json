@@ -17,8 +17,8 @@
     "published": "Tue, 22 Dec 2026 21:18:22 GMT",
     "published_iso": "2026-12-22T21:18:22+00:00"
   },
-  "discovered_at": "2026-12-25T17:22:01.243172+00:00",
-  "enriched_at": "2026-12-25T17:22:01.360950+00:00",
+  "discovered_at": "2026-12-25T22:09:22.015204+00:00",
+  "enriched_at": "2026-12-25T22:09:22.139667+00:00",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'Sunderland' не найден в справочнике TM"
 }
