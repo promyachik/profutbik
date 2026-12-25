@@ -19,7 +19,7 @@
     "published_iso": "2026-07-20T16:00:00+03:00"
   },
   "discovered_at": "2026-09-05T20:01:34.607417+00:00",
-  "enriched_at": "2026-12-25T02:46:19.821757+00:00",
+  "enriched_at": "2026-12-25T10:15:13.803904+00:00",
   "tm_to_club_id": "131",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'Barcelona' не найден в справочнике TM"

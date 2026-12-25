@@ -18,7 +18,7 @@
     "published_iso": "2026-09-04T21:07:33+00:00"
   },
   "discovered_at": "2026-09-28T19:36:43.354114+00:00",
-  "enriched_at": "2026-12-25T02:46:27.371866+00:00",
+  "enriched_at": "2026-12-25T10:15:25.261676+00:00",
   "tm_to_club_id": "631",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'Chelsea' не найден в справочнике TM"
