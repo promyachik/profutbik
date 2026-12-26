@@ -18,7 +18,7 @@
     "published_iso": "2026-09-03T20:54:27+00:00"
   },
   "discovered_at": "2026-09-27T18:17:13.991162+00:00",
-  "enriched_at": "2026-12-26T08:59:07.416084+00:00",
+  "enriched_at": "2026-12-26T15:39:24.885106+00:00",
   "tm_to_club_id": "29",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'Everton' не найден в справочнике TM"
