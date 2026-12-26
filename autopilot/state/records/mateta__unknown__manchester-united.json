@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "kind": "rumour",
+  "entity_id": "mateta__unknown__manchester-united",
+  "player": "Mateta",
+  "from_club": "",
+  "to_club": "Manchester United",
+  "fee_raw": "",
+  "verdict": "NEW_CANDIDATE",
+  "verdict_reason": "",
+  "pipeline_state": "NEEDS_REVIEW",
+  "source": {
+    "publisher": "BBC Sport",
+    "tier": "major_media",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c5m22errnkdxo?at_medium=RSS&at_campaign=rss",
+    "title": "Man Utd and Barcelona eye Mateta - Sunday's gossip",
+    "published": "Sat, 26 Dec 2026 20:21:21 GMT",
+    "published_iso": "2026-12-26T20:21:21+00:00"
+  },
+  "discovered_at": "2026-12-26T23:33:22.235838+00:00",
+  "enriched_at": "2026-12-26T23:33:51.560411+00:00",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Manchester United' не найден в справочнике TM"
+}
