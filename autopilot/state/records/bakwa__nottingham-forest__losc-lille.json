@@ -8,7 +8,7 @@
   "to_club": "LOSC Lille",
   "fee_raw": "",
   "verdict": "DUPLICATE_EXISTING",
-  "pipeline_state": "RETRY",
+  "pipeline_state": "SKIPPED_DUPLICATE",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-26T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.551657+00:00",
-  "enriched_at": "2026-12-25T22:11:02.822434+00:00",
+  "enriched_at": "2026-12-26T02:16:58.142756+00:00",
   "tm_to_club_id": "1082",
   "tm_player_id": "540664",
   "birth_date": "2002-08-26",

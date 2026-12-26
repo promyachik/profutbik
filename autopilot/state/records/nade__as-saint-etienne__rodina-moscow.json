@@ -8,7 +8,7 @@
   "to_club": "Rodina Moscow",
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
-  "pipeline_state": "RETRY",
+  "pipeline_state": "ENRICHED",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-27T12:00:00+00:00"
   },
   "discovered_at": "2026-09-06T17:26:39.114814+00:00",
-  "enriched_at": "2026-12-25T22:20:14.548431+00:00",
+  "enriched_at": "2026-12-26T02:17:19.674002+00:00",
   "tm_to_club_id": "59024",
   "tm_player_id": "494586",
   "birth_date": "1999-03-04",
@@ -79,6 +79,6 @@
     "city": "Moscow"
   },
   "verdict_reason": "",
-  "block_reason": "TM_SQUAD_UNAVAILABLE",
-  "block_detail": "The read operation timed out"
+  "block_reason": "",
+  "block_detail": ""
 }
