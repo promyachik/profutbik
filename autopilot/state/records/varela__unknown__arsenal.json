@@ -18,7 +18,7 @@
     "published_iso": "2026-10-26T21:38:42+00:00"
   },
   "discovered_at": "2026-11-19T18:36:47.646223+00:00",
-  "enriched_at": "2026-12-26T02:17:26.060696+00:00",
+  "enriched_at": "2026-12-26T08:59:07.416575+00:00",
   "tm_to_club_id": "11",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'Arsenal' не найден в справочнике TM"
