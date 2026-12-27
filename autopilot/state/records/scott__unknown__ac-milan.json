@@ -18,7 +18,7 @@
     "published_iso": "2026-10-10T22:01:20+00:00"
   },
   "discovered_at": "2026-11-03T17:45:24.297923+00:00",
-  "enriched_at": "2026-12-27T10:03:30.512117+00:00",
+  "enriched_at": "2026-12-27T16:55:06.445091+00:00",
   "tm_to_club_id": "5",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'AC Milan' не найден в справочнике TM"

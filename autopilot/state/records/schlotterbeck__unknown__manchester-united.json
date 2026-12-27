@@ -17,8 +17,8 @@
     "published": "Wed, 16 Dec 2026 23:24:15 GMT",
     "published_iso": "2026-12-16T23:24:15+00:00"
   },
-  "discovered_at": "2026-12-27T10:03:03.470894+00:00",
-  "enriched_at": "2026-12-27T10:03:30.511054+00:00",
+  "discovered_at": "2026-12-27T16:54:31.413251+00:00",
+  "enriched_at": "2026-12-27T16:55:06.444480+00:00",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'Manchester United' не найден в справочнике TM"
 }
