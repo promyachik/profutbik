@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "kind": "rumour",
+  "entity_id": "carreras__unknown__liverpool",
+  "player": "Carreras",
+  "from_club": "",
+  "to_club": "Liverpool",
+  "fee_raw": "",
+  "verdict": "NEW_CANDIDATE",
+  "verdict_reason": "",
+  "pipeline_state": "NEEDS_REVIEW",
+  "source": {
+    "publisher": "BBC Sport",
+    "tier": "major_media",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmq88kj9pgk3o?at_medium=RSS&at_campaign=rss",
+    "title": "Liverpool & Chelsea eye Carreras - Tuesday's gossip",
+    "published": "Mon, 28 Dec 2026 20:08:37 GMT",
+    "published_iso": "2026-12-28T20:08:37+00:00"
+  },
+  "discovered_at": "2026-12-29T02:53:40.724991+00:00",
+  "enriched_at": "2026-12-29T02:53:52.470066+00:00",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Liverpool' не найден в справочнике TM"
+}
