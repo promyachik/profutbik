@@ -17,8 +17,8 @@
     "published": "Mon, 28 Dec 2026 23:18:38 GMT",
     "published_iso": "2026-12-28T23:18:38+00:00"
   },
-  "discovered_at": "2026-12-29T02:53:40.793424+00:00",
-  "enriched_at": "2026-12-29T02:54:10.693496+00:00",
+  "discovered_at": "2026-12-29T10:44:44.825111+00:00",
+  "enriched_at": "2026-12-29T10:45:24.775808+00:00",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'Fulham' не найден в справочнике TM"
 }

@@ -17,8 +17,8 @@
     "published": "Fri, 11 Dec 2026 22:11:22 GMT",
     "published_iso": "2026-12-11T22:11:22+00:00"
   },
-  "discovered_at": "2026-12-29T02:53:42.597463+00:00",
-  "enriched_at": "2026-12-29T02:54:02.646465+00:00",
+  "discovered_at": "2026-12-29T10:44:46.861361+00:00",
+  "enriched_at": "2026-12-29T10:45:14.540775+00:00",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'Manchester City' не найден в справочнике TM"
 }
