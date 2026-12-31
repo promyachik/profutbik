@@ -18,7 +18,7 @@
     "published_iso": "2026-12-31T09:18:11+00:00"
   },
   "discovered_at": "2026-12-31T17:28:42.498654+00:00",
-  "enriched_at": "2026-12-31T17:30:26.113840+00:00",
+  "enriched_at": "2026-12-31T23:09:47.897865+00:00",
   "block_reason": "TM_CLUB_UNRESOLVED",
   "block_detail": "клуб назначения 'Bologna' не найден в справочнике TM"
 }

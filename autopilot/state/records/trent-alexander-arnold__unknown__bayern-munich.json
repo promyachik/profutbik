@@ -17,8 +17,8 @@
     "published": "Sat, 26 Dec 2026 12:17:02 GMT",
     "published_iso": "2026-12-26T12:17:02+00:00"
   },
-  "discovered_at": "2026-12-31T17:30:12.927684+00:00",
-  "enriched_at": "2026-12-31T17:30:40.024836+00:00",
+  "discovered_at": "2026-12-31T22:49:21.238390+00:00",
+  "enriched_at": "2026-12-31T23:16:10.009225+00:00",
   "tm_to_club_id": "27",
   "found_in": "local_index",
   "tm_from_club_id": "418",
@@ -64,7 +64,7 @@
       "Sacha Boey"
     ],
     "value_rank": null,
-    "squad_total": 26,
+    "squad_total": 25,
     "younger_than": 9
   },
   "to_club_official_name": "FC Bayern Munich",
