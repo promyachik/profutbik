@@ -1,0 +1,24 @@
+{
+  "schema_version": 2,
+  "kind": "rumour",
+  "entity_id": "elding__unknown__bologna",
+  "player": "Elding",
+  "from_club": "",
+  "to_club": "Bologna",
+  "fee_raw": "",
+  "verdict": "NEW_CANDIDATE",
+  "verdict_reason": "",
+  "pipeline_state": "NEEDS_REVIEW",
+  "source": {
+    "publisher": "BBC Sport",
+    "tier": "major_media",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqy00xgp9l0zo?at_medium=RSS&at_campaign=rss",
+    "title": "Hibs' Elding linked with Bologna - gossip",
+    "published": "Thu, 31 Dec 2026 09:18:11 GMT",
+    "published_iso": "2026-12-31T09:18:11+00:00"
+  },
+  "discovered_at": "2026-12-31T17:28:42.498654+00:00",
+  "enriched_at": "2026-12-31T17:30:26.113840+00:00",
+  "block_reason": "TM_CLUB_UNRESOLVED",
+  "block_detail": "клуб назначения 'Bologna' не найден в справочнике TM"
+}
