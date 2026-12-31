@@ -18,7 +18,7 @@
     "published_iso": "2026-08-21T12:00:00+00:00"
   },
   "discovered_at": "2026-09-06T17:26:39.115402+00:00",
-  "enriched_at": "2026-12-31T01:54:02.883378+00:00",
+  "enriched_at": "2026-12-31T09:15:56.774215+00:00",
   "tm_to_club_id": "932",
   "tm_player_id": "622461",
   "birth_date": "2002-09-25",
@@ -63,16 +63,16 @@
   },
   "to_club_official_name": "Lokomotiv Moscow",
   "to_club_context": {
-    "squad_size": 28,
-    "average_age": "26.0",
+    "squad_size": 31,
+    "average_age": "25.6",
     "squad_value": {
       "prefix": "€",
-      "content": "69.35",
+      "content": "70.00",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "2.48",
+      "content": "2.26",
       "suffix": "M"
     },
     "stadium": "Bolshaya Cherkizovskaya, 125A",

@@ -18,7 +18,7 @@
     "published_iso": "2026-08-21T12:00:00+00:00"
   },
   "discovered_at": "2026-09-06T17:26:39.114112+00:00",
-  "enriched_at": "2026-12-31T01:54:21.854622+00:00",
+  "enriched_at": "2026-12-31T09:16:11.739655+00:00",
   "tm_to_club_id": "964",
   "tm_player_id": "691920",
   "birth_date": "2002-06-13",
@@ -54,9 +54,9 @@
     "same_position_names": [
       "Wilmar Barrios"
     ],
-    "value_rank": 10,
-    "squad_total": 27,
-    "younger_than": 15
+    "value_rank": 9,
+    "squad_total": 25,
+    "younger_than": 14
   },
   "to_club_official_name": "Zenit St. Petersburg",
   "to_club_context": {

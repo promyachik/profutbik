@@ -18,7 +18,7 @@
     "published_iso": "2026-08-31T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.560887+00:00",
-  "enriched_at": "2026-12-31T01:54:35.365704+00:00",
+  "enriched_at": "2026-12-31T09:16:21.616757+00:00",
   "tm_to_club_id": "1082",
   "tm_player_id": "589128",
   "birth_date": "1998-08-28",
@@ -61,16 +61,16 @@
   },
   "to_club_official_name": "LOSC Lille",
   "to_club_context": {
-    "squad_size": 26,
-    "average_age": "25.7",
+    "squad_size": 27,
+    "average_age": "25.6",
     "squad_value": {
       "prefix": "€",
-      "content": "276.70",
+      "content": "280.70",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "10.64",
+      "content": "10.40",
       "suffix": "M"
     },
     "stadium": "Domaine de Luchin",
