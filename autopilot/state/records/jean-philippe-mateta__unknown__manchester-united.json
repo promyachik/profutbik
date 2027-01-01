@@ -3,12 +3,12 @@
   "kind": "rumour",
   "entity_id": "jean-philippe-mateta__unknown__manchester-united",
   "player": "Jean-Philippe Mateta",
-  "from_club": "Crystal Palace",
+  "from_club": "",
   "to_club": "Manchester United",
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "RUMOR_READY",
+  "pipeline_state": "RETRY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -17,72 +17,9 @@
     "published": "Sat, 26 Dec 2026 20:21:21 GMT",
     "published_iso": "2026-12-26T20:21:21+00:00"
   },
-  "discovered_at": "2027-01-01T03:46:10.936000+00:00",
-  "enriched_at": "2027-01-01T03:48:50.979257+00:00",
+  "discovered_at": "2027-01-01T12:36:04.633411+00:00",
+  "enriched_at": "2027-01-01T13:11:55.287537+00:00",
   "tm_to_club_id": "985",
-  "found_in": "local_index",
-  "tm_from_club_id": "873",
-  "tm_player_id": "420002",
-  "player_full_name": "Jean-Philippe Mateta",
-  "birth_date": "1997-06-28",
-  "age": 29,
-  "position": "Centre-Forward",
-  "position_short": "CF",
-  "preferred_foot": "right",
-  "height": 1.92,
-  "contract_until": "2027-06-30",
-  "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/420002-1723202650.jpg",
-  "market_value_points": [
-    {
-      "date": "2025-12-09",
-      "value_eur_m": 40.0
-    },
-    {
-      "date": "2026-06-03",
-      "value_eur_m": 30.0
-    },
-    {
-      "date": "2026-12-17",
-      "value_eur_m": 23.0
-    }
-  ],
-  "nationality_ids": {
-    "nationalityId": 50,
-    "secondNationalityId": 193
-  },
-  "birth_place": "Sevran",
-  "former_clubs_note": "Olympique de Sevran (2004-2010), Sevran FC (2010-2011), JA Drancy (2011-2014), LB Châteauroux (2014-2016)",
-  "shirt_number": 14,
-  "is_captain": false,
-  "transfer_date": "2022-01-31",
-  "national_team_debut": "",
-  "squad_analysis": {
-    "same_position_count": 2,
-    "same_position_names": [
-      "Benjamin Šeško",
-      "Joshua Zirkzee"
-    ],
-    "value_rank": null,
-    "squad_total": 29,
-    "younger_than": 5
-  },
-  "to_club_official_name": "Manchester United",
-  "to_club_context": {
-    "squad_size": 29,
-    "average_age": "26.5",
-    "squad_value": {
-      "prefix": "€",
-      "content": "804.78",
-      "suffix": "M"
-    },
-    "average_player_value": {
-      "prefix": "€",
-      "content": "27.75",
-      "suffix": "M"
-    },
-    "stadium": "Sir Matt Busby Way",
-    "city": "Manchester"
-  },
-  "block_reason": "",
-  "block_detail": ""
+  "block_reason": "TM_PLAYER_UNAVAILABLE",
+  "block_detail": "The read operation timed out"
 }

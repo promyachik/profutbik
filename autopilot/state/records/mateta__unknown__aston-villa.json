@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "RUMOR_READY",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-26T09:07:26+00:00"
   },
   "discovered_at": "2026-09-18T19:09:33.452739+00:00",
-  "enriched_at": "2027-01-01T03:49:07.095606+00:00",
+  "enriched_at": "2027-01-01T13:19:32.165387+00:00",
   "tm_to_club_id": "405",
   "tm_from_club_id": "873",
   "tm_player_id": "420002",
