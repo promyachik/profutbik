@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "RUMOR_READY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-26T20:54:18+00:00"
   },
   "discovered_at": "2026-10-20T16:49:42.753515+00:00",
-  "enriched_at": "2026-12-31T23:16:06.085950+00:00",
+  "enriched_at": "2027-01-01T03:49:31.609899+00:00",
   "tm_to_club_id": "27",
   "tm_from_club_id": "131",
   "tm_player_id": "293385",
@@ -59,7 +59,7 @@
       "Jamal Musiala"
     ],
     "value_rank": null,
-    "squad_total": 25,
+    "squad_total": 26,
     "younger_than": 9
   },
   "to_club_official_name": "FC Bayern Munich",
@@ -79,8 +79,8 @@
     "stadium": "Säbener Straße 51-57",
     "city": "München"
   },
-  "block_reason": "слух не публикуется",
-  "block_detail": "не определены API-Football id клубов",
+  "block_reason": "",
+  "block_detail": "",
   "rumor_attempts": 254,
   "found_in": "local_index"
 }

@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-24T20:16:58+00:00"
   },
   "discovered_at": "2026-10-18T18:01:29.942595+00:00",
-  "enriched_at": "2026-12-31T22:49:21.366835+00:00",
+  "enriched_at": "2027-01-01T03:46:57.734152+00:00",
   "tm_to_club_id": "631",
   "tm_from_club_id": "989",
   "tm_player_id": "855256",
@@ -79,8 +79,9 @@
     "stadium": "Fulham Road",
     "city": "London"
   },
-  "block_reason": "TM_CLUB_UNRESOLVED",
-  "block_detail": "клуб назначения 'Chelsea' не найден в справочнике TM",
+  "block_reason": "",
+  "block_detail": "",
   "rumor_slug": "alex-scott-chelsea",
-  "rumor_published_at": "2026-10-18T18:03:46.797459+00:00"
+  "rumor_published_at": "2026-10-18T18:03:46.797459+00:00",
+  "found_in": "local_index"
 }

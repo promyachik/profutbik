@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "RUMOR_READY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,10 +18,10 @@
     "published_iso": "2026-11-29T21:16:24+00:00"
   },
   "discovered_at": "2026-12-23T17:51:33.690976+00:00",
-  "enriched_at": "2026-12-31T23:16:08.411673+00:00",
+  "enriched_at": "2027-01-01T03:50:09.693273+00:00",
   "tm_to_club_id": "985",
-  "block_reason": "TM_CLUB_UNRESOLVED",
-  "block_detail": "клуб назначения 'Manchester United' не найден в справочнике TM",
+  "block_reason": "",
+  "block_detail": "",
   "tm_from_club_id": "148",
   "tm_player_id": "378710",
   "player_full_name": "Richarlison",
@@ -31,7 +31,7 @@
   "position_short": "CF",
   "preferred_foot": "right",
   "height": 1.84,
-  "contract_until": "2027-06-30",
+  "contract_until": "2029-06-30",
   "portrait_url": "https://img.a.transfermarkt.technology/portrait/big/378710-1798115752.jpg",
   "market_value_points": [
     {
@@ -53,9 +53,9 @@
   },
   "birth_place": "Nova Venécia",
   "former_clubs_note": "Real Noroeste (2013-2014), América Futebol Clube (2014-2015)",
-  "shirt_number": 9,
+  "shirt_number": null,
   "is_captain": false,
-  "transfer_date": "2022-07-01",
+  "transfer_date": "2027-01-01",
   "national_team_debut": "",
   "squad_analysis": {
     "same_position_count": 2,
@@ -85,5 +85,6 @@
     "city": "Manchester"
   },
   "rumor_slug": "richarlison-manchester-united",
-  "rumor_published_at": "2026-12-23T23:01:19.181146+00:00"
+  "rumor_published_at": "2026-12-23T23:01:19.181146+00:00",
+  "found_in": "local_index"
 }

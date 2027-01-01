@@ -1,0 +1,19 @@
+{
+  "generated_at": "2027-01-01T03:51:38.435957+00:00",
+  "backup": "/home/runner/work/profutbik/profutbik/patch-backups/20270101_035138_RUMOR_RECHECK",
+  "retired": [
+    {
+      "player": "Marc Cucurella",
+      "to_club": "Real Madrid",
+      "rumor": "marc-cucurella-real-madrid-interest",
+      "transfer": "marc-cucurella-real-madrid"
+    }
+  ],
+  "promoted": [],
+  "dropped_rows": [
+    {
+      "player": "Marc Cucurella",
+      "url": "rumors/marc-cucurella-real-madrid-interest/"
+    }
+  ]
+}

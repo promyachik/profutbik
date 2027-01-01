@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "DUPLICATE_EXISTING",
   "verdict_reason": "TM ID 258878 уже на сайте: tosin-adarabioyo-tottenham-hotspur",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "SKIPPED_DUPLICATE",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-20T08:59:24+00:00"
   },
   "discovered_at": "2026-09-12T21:24:03.471289+00:00",
-  "enriched_at": "2026-12-31T23:16:10.008552+00:00",
+  "enriched_at": "2027-01-01T03:50:56.734335+00:00",
   "tm_to_club_id": "405",
   "tm_from_club_id": "148",
   "tm_player_id": "258878",
@@ -65,7 +65,7 @@
     ],
     "value_rank": null,
     "squad_total": 28,
-    "younger_than": 6
+    "younger_than": 7
   },
   "to_club_official_name": "Aston Villa",
   "to_club_context": {
@@ -85,5 +85,6 @@
     "city": "Birmingham"
   },
   "block_reason": "TM_CLUB_UNRESOLVED",
-  "block_detail": "клуб назначения 'Aston Villa' не найден в справочнике TM"
+  "block_detail": "клуб назначения 'Aston Villa' не найден в справочнике TM",
+  "found_in": "local_index"
 }

@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-02T21:36:32+00:00"
   },
   "discovered_at": "2026-09-26T17:58:11.615179+00:00",
-  "enriched_at": "2026-12-31T23:09:47.898537+00:00",
+  "enriched_at": "2027-01-01T03:48:01.669871+00:00",
   "tm_to_club_id": "11",
   "tm_from_club_id": "989",
   "tm_player_id": "955357",
@@ -64,7 +64,7 @@
   "to_club_official_name": "Arsenal FC",
   "to_club_context": {
     "squad_size": 24,
-    "average_age": "26.7",
+    "average_age": "26.8",
     "squad_value": {
       "prefix": "€",
       "content": "1.33",
@@ -78,8 +78,9 @@
     "stadium": "Highbury House, 75 Drayton Park",
     "city": "London"
   },
-  "block_reason": "TM_CLUB_UNRESOLVED",
-  "block_detail": "клуб назначения 'Arsenal' не найден в справочнике TM",
+  "block_reason": "",
+  "block_detail": "",
   "rumor_slug": "junior-kroupi-arsenal",
-  "rumor_published_at": "2026-09-26T18:00:53.274369+00:00"
+  "rumor_published_at": "2026-09-26T18:00:53.274369+00:00",
+  "found_in": "local_index"
 }

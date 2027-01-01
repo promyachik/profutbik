@@ -8,7 +8,7 @@
   "fee_raw": "£30m",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "RUMOR_READY",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T05:43:23+00:00"
   },
   "discovered_at": "2026-09-24T19:57:18.288224+00:00",
-  "enriched_at": "2026-12-31T23:16:10.271858+00:00",
+  "enriched_at": "2027-01-01T03:51:01.576705+00:00",
   "tm_to_club_id": "703",
   "tm_from_club_id": "31",
   "tm_player_id": "1045123",
@@ -60,28 +60,29 @@
       "Ryan Yates"
     ],
     "value_rank": null,
-    "squad_total": 24,
-    "younger_than": 24
+    "squad_total": 25,
+    "younger_than": 25
   },
   "to_club_official_name": "Nottingham Forest",
   "to_club_context": {
-    "squad_size": 24,
-    "average_age": "27.3",
+    "squad_size": 25,
+    "average_age": "27.2",
     "squad_value": {
       "prefix": "€",
-      "content": "559.80",
+      "content": "572.80",
       "suffix": "M"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "23.32",
+      "content": "22.91",
       "suffix": "M"
     },
     "stadium": "The City Ground",
     "city": "West Bridgford"
   },
-  "block_reason": "TM_CLUB_UNRESOLVED",
-  "block_detail": "клуб назначения 'Nottingham Forest' не найден в справочнике TM",
+  "block_reason": "",
+  "block_detail": "",
   "rumor_slug": "trey-nyoni-nottingham-forest",
-  "rumor_published_at": "2026-09-24T19:58:52.547693+00:00"
+  "rumor_published_at": "2026-09-24T19:58:52.547693+00:00",
+  "found_in": "local_index"
 }

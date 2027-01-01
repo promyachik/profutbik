@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-28T21:10:44+00:00"
   },
   "discovered_at": "2026-10-22T19:25:09.452255+00:00",
-  "enriched_at": "2026-12-31T22:49:21.366290+00:00",
+  "enriched_at": "2027-01-01T03:46:55.970906+00:00",
   "tm_to_club_id": "11",
   "tm_from_club_id": "720",
   "tm_player_id": "877139",
@@ -64,7 +64,7 @@
   "to_club_official_name": "Arsenal FC",
   "to_club_context": {
     "squad_size": 24,
-    "average_age": "26.7",
+    "average_age": "26.8",
     "squad_value": {
       "prefix": "€",
       "content": "1.33",
@@ -78,8 +78,9 @@
     "stadium": "Highbury House, 75 Drayton Park",
     "city": "London"
   },
-  "block_reason": "TM_CLUB_UNRESOLVED",
-  "block_detail": "клуб назначения 'Arsenal' не найден в справочнике TM",
+  "block_reason": "",
+  "block_detail": "",
   "rumor_slug": "alberto-costa-arsenal",
-  "rumor_published_at": "2026-10-22T19:26:41.484613+00:00"
+  "rumor_published_at": "2026-10-22T19:26:41.484613+00:00",
+  "found_in": "local_index"
 }

@@ -8,7 +8,7 @@
   "to_club": "SS Lazio",
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "ENRICHED",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-27T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.574537+00:00",
-  "enriched_at": "2026-12-31T23:16:08.383352+00:00",
+  "enriched_at": "2027-01-01T03:49:54.032784+00:00",
   "tm_to_club_id": "398",
   "tm_player_id": "315865",
   "birth_date": "1999-05-19",
@@ -81,6 +81,6 @@
     "city": "Roma"
   },
   "verdict_reason": "",
-  "block_reason": "TM_CLUB_UNRESOLVED",
-  "block_detail": "клуб назначения 'SS Lazio' не найден в справочнике TM"
+  "block_reason": "",
+  "block_detail": ""
 }

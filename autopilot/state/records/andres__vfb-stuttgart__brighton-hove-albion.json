@@ -8,7 +8,7 @@
   "to_club": "Brighton & Hove Albion",
   "fee_raw": "",
   "verdict": "DUPLICATE_EXISTING",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "SKIPPED_DUPLICATE",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.559774+00:00",
-  "enriched_at": "2026-12-31T22:51:48.129147+00:00",
+  "enriched_at": "2027-01-01T03:47:12.975145+00:00",
   "tm_to_club_id": "1237",
   "tm_player_id": "948279",
   "birth_date": "2005-04-25",
@@ -44,14 +44,16 @@
     "secondNationalityId": 0
   },
   "birth_place": "Valencia",
-  "former_clubs_note": "Betera (2010-2013)\r\nLevante (2013-2018)",
+  "former_clubs_note": "UD Bétera (2010-2013), Levante UD (2013-2018), Real Madrid (2018-2014)",
   "shirt_number": 14,
   "is_captain": false,
   "transfer_date": "2026-09-01",
   "national_team_debut": "",
   "squad_analysis": {
-    "same_position_count": 0,
-    "same_position_names": [],
+    "same_position_count": 1,
+    "same_position_names": [
+      "Mats Wieffer"
+    ],
     "value_rank": 10,
     "squad_total": 30,
     "younger_than": 23

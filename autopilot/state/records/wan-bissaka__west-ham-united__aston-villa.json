@@ -8,7 +8,7 @@
   "to_club": "Aston Villa",
   "fee_raw": "",
   "verdict": "DUPLICATE_EXISTING",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "SKIPPED_DUPLICATE",
   "backfill": true,
   "source": {
     "publisher": "Transfermarkt",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-21T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.569983+00:00",
-  "enriched_at": "2026-12-31T23:16:10.485652+00:00",
+  "enriched_at": "2027-01-01T03:51:14.633523+00:00",
   "tm_to_club_id": "405",
   "tm_player_id": "477758",
   "birth_date": "1997-11-26",
@@ -60,7 +60,7 @@
     ],
     "value_rank": 16,
     "squad_total": 28,
-    "younger_than": 6
+    "younger_than": 7
   },
   "to_club_official_name": "Aston Villa",
   "to_club_context": {

@@ -3206,6 +3206,26 @@
   ],
   "rumors": [
     {
+      "slug": "jarell-quansah-manchester-united",
+      "url": "rumors/jarell-quansah-manchester-united/",
+      "title": "Jarell Quansah и Manchester United: слух",
+      "player": "Jarell Quansah",
+      "tm_id": "632349",
+      "status": "rumour",
+      "status_display": "слух",
+      "status_css": "is-rumor",
+      "group": "rumor",
+      "date": "2027-01-01T03:51:38+00:00",
+      "sort_ts": 1798775498.0,
+      "from_name": "Bayer 04 Leverkusen",
+      "to_name": "Manchester United",
+      "from_logo": "images/clubs/api/rendered/168-09eb1c899095.png",
+      "to_logo": "images/clubs/api/rendered/33-6dff7e1a3d7d.png",
+      "fee": "Сумма не называется",
+      "from_club_id": "168",
+      "to_club_id": "33"
+    },
+    {
       "slug": "nico-schlotterbeck-manchester-united",
       "url": "rumors/nico-schlotterbeck-manchester-united/",
       "title": "Nico Schlotterbeck и Manchester United: слух",
@@ -3244,26 +3264,6 @@
       "fee": "Сумма не называется",
       "from_club_id": "34",
       "to_club_id": "40"
-    },
-    {
-      "slug": "jarell-quansah-chelsea",
-      "url": "rumors/jarell-quansah-chelsea/",
-      "title": "Jarell Quansah и Chelsea: слух",
-      "player": "Jarell Quansah",
-      "tm_id": "632349",
-      "status": "rumour",
-      "status_display": "слух",
-      "status_css": "is-rumor",
-      "group": "rumor",
-      "date": "2026-12-16T08:01:15+00:00",
-      "sort_ts": 1797408075.0,
-      "from_name": "Bayer 04 Leverkusen",
-      "to_name": "Chelsea",
-      "from_logo": "images/clubs/api/rendered/168-09eb1c899095.png",
-      "to_logo": "images/clubs/api/rendered/49-ae568c1935d8.png",
-      "fee": "Сумма не называется",
-      "from_club_id": "168",
-      "to_club_id": "49"
     },
     {
       "slug": "michael-kayode-manchester-city",

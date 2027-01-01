@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "DUPLICATE_EXISTING",
   "verdict_reason": "TM ID 623570 уже на сайте: iliman-ndiaye-manchester-city",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "SKIPPED_DUPLICATE",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-08-27T21:33:44+00:00"
   },
   "discovered_at": "2026-09-20T19:42:07.839196+00:00",
-  "enriched_at": "2026-12-31T23:14:04.850696+00:00",
+  "enriched_at": "2027-01-01T03:48:49.426361+00:00",
   "tm_to_club_id": "281",
   "tm_player_id": "623570",
   "player_full_name": "Iliman Ndiaye",

@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "NEEDS_REVIEW",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,13 +18,13 @@
     "published_iso": "2026-11-15T20:47:44+00:00"
   },
   "discovered_at": "2026-12-09T18:49:21.798284+00:00",
-  "enriched_at": "2026-12-31T22:59:47.909481+00:00",
+  "enriched_at": "2027-01-01T03:47:32.956382+00:00",
   "tm_to_club_id": "985",
   "tm_from_club_id": "931",
   "tm_player_id": "461883",
   "player_full_name": "Calvin Bassey",
   "birth_date": "1999-12-31",
-  "age": 26,
+  "age": 27,
   "position": "Centre-Back",
   "position_short": "CB",
   "preferred_foot": "left",
@@ -61,7 +61,7 @@
     ],
     "value_rank": null,
     "squad_total": 29,
-    "younger_than": 14
+    "younger_than": 9
   },
   "to_club_official_name": "Manchester United",
   "to_club_context": {
@@ -80,8 +80,9 @@
     "stadium": "Sir Matt Busby Way",
     "city": "Manchester"
   },
-  "block_reason": "TM_CLUB_UNRESOLVED",
-  "block_detail": "клуб назначения 'Manchester United' не найден в справочнике TM",
+  "block_reason": "",
+  "block_detail": "",
   "rumor_slug": "calvin-bassey-manchester-united",
-  "rumor_published_at": "2026-12-09T18:52:12.623238+00:00"
+  "rumor_published_at": "2026-12-09T18:52:12.623238+00:00",
+  "found_in": "local_index"
 }
