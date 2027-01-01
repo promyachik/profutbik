@@ -18,7 +18,7 @@
     "published_iso": "2026-10-30T23:08:16+00:00"
   },
   "discovered_at": "2026-11-23T10:39:30.153835+00:00",
-  "enriched_at": "2027-01-01T13:01:57.772723+00:00",
+  "enriched_at": "2027-01-01T20:29:09.912754+00:00",
   "tm_to_club_id": "985",
   "tm_from_club_id": "131",
   "tm_player_id": "636703",
@@ -62,7 +62,22 @@
     "younger_than": 19
   },
   "to_club_official_name": "Manchester United",
-  "to_club_context": {},
+  "to_club_context": {
+    "squad_size": 29,
+    "average_age": "26.5",
+    "squad_value": {
+      "prefix": "€",
+      "content": "804.78",
+      "suffix": "M"
+    },
+    "average_player_value": {
+      "prefix": "€",
+      "content": "27.75",
+      "suffix": "M"
+    },
+    "stadium": "Sir Matt Busby Way",
+    "city": "Manchester"
+  },
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "fermin-lopez-manchester-united",

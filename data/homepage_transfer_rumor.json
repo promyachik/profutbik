@@ -3206,6 +3206,26 @@
   ],
   "rumors": [
     {
+      "slug": "jean-philippe-mateta-manchester-united",
+      "url": "rumors/jean-philippe-mateta-manchester-united/",
+      "title": "Jean-Philippe Mateta и Manchester United: слух",
+      "player": "Jean-Philippe Mateta",
+      "tm_id": "420002",
+      "status": "rumour",
+      "status_display": "слух",
+      "status_css": "is-rumor",
+      "group": "rumor",
+      "date": "2027-01-01T20:31:26+00:00",
+      "sort_ts": 1798835486.0,
+      "from_name": "Crystal Palace",
+      "to_name": "Manchester United",
+      "from_logo": "images/clubs/api/rendered/52-28d340ff0fec.png",
+      "to_logo": "images/clubs/api/rendered/33-6dff7e1a3d7d.png",
+      "fee": "Сумма не называется",
+      "from_club_id": "52",
+      "to_club_id": "33"
+    },
+    {
       "slug": "jarell-quansah-manchester-united",
       "url": "rumors/jarell-quansah-manchester-united/",
       "title": "Jarell Quansah и Manchester United: слух",
@@ -3924,26 +3944,6 @@
       "fee": "€55 млн",
       "from_club_id": "65",
       "to_club_id": "489"
-    },
-    {
-      "slug": "jean-philippe-mateta-aston-villa",
-      "url": "rumors/jean-philippe-mateta-aston-villa/",
-      "title": "Jean-Philippe Mateta и Aston Villa: переговоры",
-      "player": "Jean-Philippe Mateta",
-      "tm_id": "420002",
-      "status": "negotiations",
-      "status_display": "переговоры",
-      "status_css": "is-talks",
-      "group": "rumor",
-      "date": "2026-09-05T23:18:47+03:00",
-      "sort_ts": 1788639527.0,
-      "from_name": "Crystal Palace",
-      "to_name": "Aston Villa",
-      "from_logo": "images/clubs/api/rendered/52-3a5b60eb010b.png",
-      "to_logo": "images/clubs/api/rendered/66-15f20ce5969b.png",
-      "fee": "Сумма не называется",
-      "from_club_id": "52",
-      "to_club_id": "66"
     },
     {
       "slug": "yankuba-minteh-liverpool",

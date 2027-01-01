@@ -18,9 +18,8 @@
     "published_iso": "2026-12-08T21:06:21+00:00"
   },
   "discovered_at": "2027-01-01T12:36:04.645460+00:00",
-  "enriched_at": "2027-01-01T13:24:58.771053+00:00",
+  "enriched_at": "2027-01-01T20:31:14.829459+00:00",
   "tm_to_club_id": "985",
-  "found_in": "local_index",
   "tm_from_club_id": "148",
   "tm_player_id": "556385",
   "player_full_name": "Destiny Udogie",
@@ -84,5 +83,6 @@
     "city": "Manchester"
   },
   "block_reason": "",
-  "block_detail": ""
+  "block_detail": "",
+  "found_in": "local_index"
 }

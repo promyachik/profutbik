@@ -19,7 +19,7 @@
     "published_iso": "2026-07-21T17:00:00+03:00"
   },
   "discovered_at": "2026-09-05T20:01:34.608130+00:00",
-  "enriched_at": "2027-01-01T12:49:32.954101+00:00",
+  "enriched_at": "2027-01-01T20:27:36.930437+00:00",
   "tm_to_club_id": "418",
   "tm_player_id": "284857",
   "birth_date": "1998-07-22",
@@ -81,6 +81,6 @@
   "block_reason": "",
   "block_detail": "игрок в составе Real Madrid; слух снят, адрес ведёт на /transfers/marc-cucurella-real-madrid/",
   "rumor_slug": "marc-cucurella-real-madrid-interest",
-  "rumor_published_at": "2027-01-01T13:25:31.440156+00:00",
-  "rumor_rechecked_at": "2027-01-01T13:25:31.992550+00:00"
+  "rumor_published_at": "2027-01-01T20:31:26.071126+00:00",
+  "rumor_rechecked_at": "2027-01-01T20:31:27.194351+00:00"
 }
