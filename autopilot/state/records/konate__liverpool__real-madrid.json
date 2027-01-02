@@ -19,7 +19,7 @@
     "published_iso": "2026-07-21T18:00:00+03:00"
   },
   "discovered_at": "2026-09-05T20:01:34.606597+00:00",
-  "enriched_at": "2027-01-02T08:24:51.152704+00:00",
+  "enriched_at": "2027-01-02T15:45:58.444016+00:00",
   "tm_to_club_id": "418",
   "tm_player_id": "357119",
   "birth_date": "1999-05-25",
@@ -87,6 +87,6 @@
   "block_reason": "",
   "block_detail": "игрок в составе Real Madrid; слух снят, адрес ведёт на /transfers/ibrahima-konate-real-madrid/",
   "rumor_slug": "ibrahima-konate-real-madrid-rumor",
-  "rumor_published_at": "2027-01-02T08:25:16.212233+00:00",
-  "rumor_rechecked_at": "2027-01-02T08:25:16.772630+00:00"
+  "rumor_published_at": "2027-01-02T15:46:27.664781+00:00",
+  "rumor_rechecked_at": "2027-01-02T15:46:28.097460+00:00"
 }

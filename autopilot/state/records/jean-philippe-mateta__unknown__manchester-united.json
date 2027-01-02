@@ -17,8 +17,8 @@
     "published": "Sat, 26 Dec 2026 20:21:21 GMT",
     "published_iso": "2026-12-26T20:21:21+00:00"
   },
-  "discovered_at": "2027-01-02T08:23:49.345451+00:00",
-  "enriched_at": "2027-01-02T08:24:47.237960+00:00",
+  "discovered_at": "2027-01-02T15:44:51.688044+00:00",
+  "enriched_at": "2027-01-02T15:45:54.060473+00:00",
   "tm_to_club_id": "985",
   "found_in": "local_index",
   "tm_from_club_id": "873",
@@ -86,5 +86,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "jean-philippe-mateta-manchester-united",
-  "rumor_published_at": "2027-01-02T08:25:15.797814+00:00"
+  "rumor_published_at": "2027-01-02T15:46:27.207067+00:00"
 }
