@@ -17,8 +17,8 @@
     "published": "Tue, 15 Dec 2026 22:28:00 GMT",
     "published_iso": "2026-12-15T22:28:00+00:00"
   },
-  "discovered_at": "2027-01-02T01:33:02.638526+00:00",
-  "enriched_at": "2027-01-02T01:36:11.409692+00:00",
+  "discovered_at": "2027-01-02T08:23:49.353762+00:00",
+  "enriched_at": "2027-01-02T08:25:09.051544+00:00",
   "tm_to_club_id": "31",
   "found_in": "local_index",
   "tm_from_club_id": "762",
@@ -70,16 +70,16 @@
   },
   "to_club_official_name": "Liverpool FC",
   "to_club_context": {
-    "squad_size": 32,
-    "average_age": "25.4",
+    "squad_size": 31,
+    "average_age": "25.7",
     "squad_value": {
       "prefix": "€",
-      "content": "1.16",
+      "content": "1.15",
       "suffix": "B"
     },
     "average_player_value": {
       "prefix": "€",
-      "content": "36.24",
+      "content": "37.25",
       "suffix": "M"
     },
     "stadium": "Anfield Road",
