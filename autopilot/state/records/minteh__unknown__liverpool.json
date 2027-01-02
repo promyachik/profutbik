@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "RUMOR_READY",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -18,7 +18,7 @@
     "published_iso": "2026-09-04T10:44:37+00:00"
   },
   "discovered_at": "2026-09-05T11:51:40.616800+00:00",
-  "enriched_at": "2027-01-01T20:30:08.581523+00:00",
+  "enriched_at": "2027-01-02T01:35:41.376692+00:00",
   "tm_to_club_id": "31",
   "block_reason": "",
   "block_detail": "",
@@ -59,7 +59,7 @@
       "Federico Chiesa"
     ],
     "value_rank": null,
-    "squad_total": 32,
+    "squad_total": 31,
     "younger_than": 23
   },
   "to_club_official_name": "Liverpool FC",

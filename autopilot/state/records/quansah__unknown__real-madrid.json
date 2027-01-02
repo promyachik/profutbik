@@ -18,7 +18,7 @@
     "published_iso": "2026-10-01T19:45:16+00:00"
   },
   "discovered_at": "2026-10-25T19:31:51.142936+00:00",
-  "enriched_at": "2027-01-01T20:31:06.352477+00:00",
+  "enriched_at": "2027-01-02T01:36:00.284735+00:00",
   "tm_to_club_id": "418",
   "tm_from_club_id": "15",
   "tm_player_id": "632349",
@@ -60,7 +60,7 @@
       "Raúl Asencio"
     ],
     "value_rank": null,
-    "squad_total": 26,
+    "squad_total": 25,
     "younger_than": 17
   },
   "to_club_official_name": "Real Madrid",

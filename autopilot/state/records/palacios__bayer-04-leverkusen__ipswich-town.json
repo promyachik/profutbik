@@ -18,7 +18,7 @@
     "published_iso": "2026-08-27T12:00:00+00:00"
   },
   "discovered_at": "2026-09-05T13:29:58.555212+00:00",
-  "enriched_at": "2027-01-01T20:30:18.999224+00:00",
+  "enriched_at": "2027-01-02T01:35:53.962329+00:00",
   "tm_to_club_id": "677",
   "tm_player_id": "401578",
   "birth_date": "1998-10-05",
@@ -54,14 +54,15 @@
   "transfer_date": "2026-08-27",
   "national_team_debut": "2018-09-08",
   "squad_analysis": {
-    "same_position_count": 2,
+    "same_position_count": 3,
     "same_position_names": [
       "Marcelino Núñez",
-      "Saša Lukić"
+      "Saša Lukić",
+      "Jack Taylor"
     ],
     "value_rank": 3,
-    "squad_total": 26,
-    "younger_than": 9
+    "squad_total": 29,
+    "younger_than": 10
   },
   "to_club_official_name": "Ipswich Town",
   "to_club_context": {

@@ -8,7 +8,7 @@
   "fee_raw": "",
   "verdict": "NEW_CANDIDATE",
   "verdict_reason": "",
-  "pipeline_state": "RUMOR_READY",
+  "pipeline_state": "PUBLISHED_AS_RUMOR",
   "source": {
     "publisher": "BBC Sport",
     "tier": "major_media",
@@ -17,8 +17,8 @@
     "published": "Sat, 26 Dec 2026 20:21:21 GMT",
     "published_iso": "2026-12-26T20:21:21+00:00"
   },
-  "discovered_at": "2027-01-01T20:24:57.560525+00:00",
-  "enriched_at": "2027-01-01T20:30:08.383529+00:00",
+  "discovered_at": "2027-01-02T01:33:02.629705+00:00",
+  "enriched_at": "2027-01-02T01:35:40.914760+00:00",
   "tm_to_club_id": "985",
   "found_in": "local_index",
   "tm_from_club_id": "873",
@@ -84,5 +84,7 @@
     "city": "Manchester"
   },
   "block_reason": "",
-  "block_detail": ""
+  "block_detail": "",
+  "rumor_slug": "jean-philippe-mateta-manchester-united",
+  "rumor_published_at": "2027-01-02T01:36:24.058380+00:00"
 }

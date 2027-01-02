@@ -18,7 +18,7 @@
     "published_iso": "2026-11-21T20:35:12+00:00"
   },
   "discovered_at": "2026-12-15T16:59:30.542294+00:00",
-  "enriched_at": "2027-01-01T20:26:52.250274+00:00",
+  "enriched_at": "2027-01-02T01:33:59.787461+00:00",
   "tm_to_club_id": "5",
   "tm_from_club_id": "985",
   "tm_player_id": "240306",
@@ -61,7 +61,7 @@
       "Alphadjo Cisse"
     ],
     "value_rank": null,
-    "squad_total": 24,
+    "squad_total": 28,
     "younger_than": 2
   },
   "to_club_official_name": "AC Milan",

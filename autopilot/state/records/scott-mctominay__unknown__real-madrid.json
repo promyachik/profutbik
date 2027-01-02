@@ -18,7 +18,7 @@
     "published_iso": "2026-10-08T21:10:23+00:00"
   },
   "discovered_at": "2026-11-01T22:45:16.498589+00:00",
-  "enriched_at": "2027-01-01T20:31:11.126377+00:00",
+  "enriched_at": "2027-01-02T01:36:04.809079+00:00",
   "tm_to_club_id": "418",
   "tm_from_club_id": "6195",
   "tm_player_id": "315969",
@@ -56,14 +56,13 @@
   "transfer_date": "2024-08-30",
   "national_team_debut": "2018-03-23",
   "squad_analysis": {
-    "same_position_count": 3,
+    "same_position_count": 2,
     "same_position_names": [
       "Federico Valverde",
-      "Eduardo Camavinga",
-      "Thiago Pitarch"
+      "Eduardo Camavinga"
     ],
     "value_rank": null,
-    "squad_total": 26,
+    "squad_total": 25,
     "younger_than": 4
   },
   "to_club_official_name": "Real Madrid",

@@ -1,0 +1,29 @@
+{
+  "generated_at": "2027-01-02T01:36:24.632919+00:00",
+  "backup": "/home/runner/work/profutbik/profutbik/patch-backups/20270102_013624_RUMOR_RECHECK",
+  "retired": [
+    {
+      "player": "Ibrahima Konaté",
+      "to_club": "Real Madrid",
+      "rumor": "ibrahima-konate-real-madrid-rumor",
+      "transfer": "ibrahima-konate-real-madrid"
+    },
+    {
+      "player": "Marc Cucurella",
+      "to_club": "Real Madrid",
+      "rumor": "marc-cucurella-real-madrid-interest",
+      "transfer": "marc-cucurella-real-madrid"
+    }
+  ],
+  "promoted": [],
+  "dropped_rows": [
+    {
+      "player": "Ibrahima Konaté",
+      "url": "rumors/ibrahima-konate-real-madrid-rumor/"
+    },
+    {
+      "player": "Marc Cucurella",
+      "url": "rumors/marc-cucurella-real-madrid-interest/"
+    }
+  ]
+}

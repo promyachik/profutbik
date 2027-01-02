@@ -18,7 +18,7 @@
     "published_iso": "2026-09-01T22:40:28+00:00"
   },
   "discovered_at": "2026-09-25T18:03:49.290226+00:00",
-  "enriched_at": "2027-01-01T20:29:21.220516+00:00",
+  "enriched_at": "2027-01-02T01:35:26.792134+00:00",
   "tm_to_club_id": "31",
   "tm_from_club_id": "631",
   "tm_player_id": "620322",
@@ -58,7 +58,7 @@
       "Conor Bradley"
     ],
     "value_rank": null,
-    "squad_total": 32,
+    "squad_total": 31,
     "younger_than": 18
   },
   "to_club_official_name": "Liverpool FC",

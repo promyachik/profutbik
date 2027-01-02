@@ -17,8 +17,8 @@
     "published": "Sat, 26 Dec 2026 12:17:02 GMT",
     "published_iso": "2026-12-26T12:17:02+00:00"
   },
-  "discovered_at": "2027-01-01T20:24:57.563139+00:00",
-  "enriched_at": "2027-01-01T20:29:24.012868+00:00",
+  "discovered_at": "2027-01-02T01:33:02.631899+00:00",
+  "enriched_at": "2027-01-02T01:35:30.043656+00:00",
   "tm_to_club_id": "985",
   "found_in": "local_index",
   "tm_from_club_id": "15",
@@ -84,5 +84,5 @@
   "block_reason": "",
   "block_detail": "",
   "rumor_slug": "jarell-quansah-manchester-united",
-  "rumor_published_at": "2027-01-01T20:31:26.076806+00:00"
+  "rumor_published_at": "2027-01-02T01:36:23.932909+00:00"
 }
